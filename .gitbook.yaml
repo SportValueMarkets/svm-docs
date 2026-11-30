@@ -4,6 +4,8 @@ structure:
   readme: README.md
   summary: SUMMARY.md
 
+# Old page paths, so links to them keep working. Sources have no leading slash or .md;
+# targets are files. GitBook ignores a redirect while a page still exists at its source.
 redirects:
   getting-started/how-it-works: user-guide/coins-and-free-to-play.md
   getting-started/creating-an-account-on-svm-free: user-guide/create-an-account.md
