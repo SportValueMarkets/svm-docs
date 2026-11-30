@@ -1,3 +1,7 @@
+---
+icon: people-group
+---
+
 # Team Indexes
 
 A team index will follow how well a team performs **compared with what was expected from each fixture**. It won't simply follow wins and losses.

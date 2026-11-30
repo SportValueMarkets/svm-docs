@@ -1,3 +1,7 @@
+---
+icon: gears
+---
+
 # How It Will Work
 
 ### Prices show the chance

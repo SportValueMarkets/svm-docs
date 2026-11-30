@@ -1,3 +1,7 @@
+---
+icon: briefcase
+---
+
 # Manage Your Portfolio
 
 {% hint style="info" %}
@@ -8,7 +12,7 @@ Your portfolio shows your balances, positions and history. Sign in, then go to [
 
 ## Free to play
 
-<figure><img src="../.gitbook/assets/guide-portfolio.jpg" alt="Free-to-play portfolio with cash, coins, portfolio value, profit and points"><figcaption><p>A new account's portfolio</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio.jpg" alt="Free-to-play portfolio with cash, coins, portfolio value, profit and points"><figcaption><p>A new account's portfolio</p></figcaption></figure></div>
 
 * **Cash and coins** are shown separately. Cash is real money. Coins have no cash value.
 * **Portfolio value** is shown in coins. Its chart uses a snapshot saved once a day, so a new account's chart will be empty at first.
@@ -23,7 +27,7 @@ Your portfolio shows your balances, positions and history. Sign in, then go to [
 
 Below the summary, choose **All**, **Indexes** or **Games** to see your open positions.
 
-<figure><img src="../.gitbook/assets/guide-positions.jpg" alt="Two index positions with Close buttons and one game position with a Sell button"><figcaption><p>Open index and game positions</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-positions.jpg" alt="Two index positions with Close buttons and one game position with a Sell button"><figcaption><p>Open index and game positions</p></figcaption></figure></div>
 
 * **Index positions** show what you put in, the entry and current prices, funding, what you'd get if you closed now, and your profit or loss. Select **Close** to close one while trading is open. To add margin, open the index page.
 * **Game positions** show your average price, shares, cost, current value and return. Select **Sell** to sell some or all of your shares while the market is accepting orders.
@@ -34,7 +38,7 @@ If you haven't traded yet, choose **Browse the indexes** or **Browse the games**
 
 Choose **History** to see each change to your coins and your balance after it. You can search, or filter by type, sport and date.
 
-<figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with index payouts, margin and fees, game trades and the starting deposit"><figcaption><p>Your coin history</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with index payouts, margin and fees, game trades and the starting deposit"><figcaption><p>Your coin history</p></figcaption></figure></div>
 
 | History shows | What it means |
 | --- | --- |
@@ -49,4 +53,4 @@ Choose **History** to see each change to your coins and your balance after it. Y
 
 Where Real money mode is available, it has its own portfolio. If you don't have a Polymarket wallet, you'll be asked to set one up. See [Modes and Wallets](modes-and-wallets.md).
 
-<figure><img src="../.gitbook/assets/guide-portfolio-real-money.png" alt="Real money portfolio asking the user to set up their wallets"><figcaption><p>Real money portfolio before wallet setup, in the test app</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio-real-money.png" alt="Real money portfolio asking the user to set up their wallets"><figcaption><p>Real money portfolio before wallet setup, in the test app</p></figcaption></figure></div>

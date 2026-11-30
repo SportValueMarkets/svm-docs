@@ -1,3 +1,7 @@
+---
+icon: trophy
+---
+
 # Leaderboards
 
 {% hint style="info" %}
@@ -15,7 +19,7 @@ To appear on the weekly leaderboard, you must have opened or closed an index pos
 
 When you're signed in, your own card shows your rank, profit, weekly return, points and estimated weekly points.
 
-<figure><img src="../.gitbook/assets/guide-leaderboard-card.png" alt="A player's leaderboard card with rank, profit, weekly return, points and estimated weekly points"><figcaption><p>Your leaderboard card</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-leaderboard-card.png" alt="A player's leaderboard card with rank, profit, weekly return, points and estimated weekly points"><figcaption><p>Your leaderboard card</p></figcaption></figure></div>
 
 ## Weekly points
 

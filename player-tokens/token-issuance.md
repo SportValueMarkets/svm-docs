@@ -1,3 +1,7 @@
+---
+icon: layer-group
+---
+
 # Token Issuance
 
 The protocol will issue crypto tokens (ERC-20 on EVM-compatible chains) that represent athletes in different sports (football, basketball, etc). We call them player tokens. They will start on Base.

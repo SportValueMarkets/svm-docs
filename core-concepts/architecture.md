@@ -1,6 +1,10 @@
+---
+icon: sitemap
+---
+
 # Architecture
 
-<figure><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app will connect Predictions, Performance Indexes and Player Tokens to their markets, shared data, rewards and future DAO"><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
+<figure><picture><source srcset="../.gitbook/assets/svm-ecosystem-dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app will connect Predictions, Performance Indexes and Player Tokens to their markets, shared data, rewards and future DAO"></picture><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
 
 One app will bring all three products together, but each product will run its market in a different way.
 

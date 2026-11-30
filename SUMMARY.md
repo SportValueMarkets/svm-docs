@@ -1,6 +1,6 @@
 # Table of contents
 
-## OVERVIEW
+## Overview
 
 * [Welcome](README.md)
 * [Why SVM](overview/why-svm.md)

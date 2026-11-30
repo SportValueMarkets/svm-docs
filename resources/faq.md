@@ -1,3 +1,7 @@
+---
+icon: circle-question
+---
+
 # FAQ
 
 These answers explain our vision. To see what you can use today, go to the [User Guide](../user-guide/create-an-account.md).

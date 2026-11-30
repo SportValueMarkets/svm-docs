@@ -1,3 +1,7 @@
+---
+icon: chart-pie
+---
+
 # Token Distribution
 
 $SVM will be distributed to different groups of holders. The planned maximum supply is **1,000,000,000 $SVM**. Burning tokens may reduce the supply over time.

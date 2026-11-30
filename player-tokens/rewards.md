@@ -1,3 +1,7 @@
+---
+icon: fire
+---
+
 # Points, Mint and Burn, and Staking
 
 Player Token rewards will start with points and a weekly mint and burn. Staking bonuses are planned for the future.
