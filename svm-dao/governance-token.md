@@ -1,3 +1,7 @@
+---
+icon: gem
+---
+
 # Governance Token
 
 **$SVM** will be the governance and utility token for the SVM ecosystem. It will connect **Predictions, Performance Indexes and Player Tokens**.

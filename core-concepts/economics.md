@@ -1,3 +1,7 @@
+---
+icon: scale-balanced
+---
+
 # Economics
 
 Our goal is one economy that connects Predictions, Performance Indexes and Player Tokens. Fees SVM earns from all three products will support the protocol, its community and the $SVM economy.

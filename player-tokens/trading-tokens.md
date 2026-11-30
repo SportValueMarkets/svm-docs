@@ -1,3 +1,7 @@
+---
+icon: right-left
+---
+
 # Trading Tokens
 
 SVM will use both a Bonding Curve and an AMM (Automated Market Maker) because they will serve two completely different stages of a token's lifecycle: the Birth (fair launch) and the Adult Life (open market trading).

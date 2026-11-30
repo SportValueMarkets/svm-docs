@@ -1,3 +1,7 @@
+---
+icon: gamepad
+---
+
 # Coins and Free to Play
 
 In Free to play, you trade with **coins**. Look for **Free to play** at the top of the page. If you can also choose Real money, see [Modes and Wallets](modes-and-wallets.md).

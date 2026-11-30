@@ -1,3 +1,7 @@
+---
+icon: forward
+---
+
 # What's Next
 
 Our vision is to make SVM the natural place to follow a game, understand it and trade your view. We plan to:

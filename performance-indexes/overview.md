@@ -1,3 +1,7 @@
+---
+icon: chart-line
+---
+
 # Overview
 
 ### 📈 Trade form, long or short

@@ -1,3 +1,7 @@
+---
+icon: person-running
+---
+
 # Player Indexes
 
 A player index will follow an athlete's form using their match scores.

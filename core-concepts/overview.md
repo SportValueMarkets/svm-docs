@@ -1,3 +1,7 @@
+---
+icon: cubes
+---
+
 # Overview
 
 ### 🌐 Sport Value Market (SVM): Ecosystem Overview

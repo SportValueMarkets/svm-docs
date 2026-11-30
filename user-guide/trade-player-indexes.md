@@ -1,3 +1,7 @@
+---
+icon: person-running
+---
+
 # Trade Player Indexes
 
 Use coins to trade a football player's form. Go **long** if you expect the price to rise, or **short** if you expect it to fall. Check that **Free to play** is selected at the top of the page.
@@ -10,7 +14,7 @@ Screenshots show our test app. Some features and figures may be different in the
 
 Select **Indexes**. You can search by name, club or league, or filter by country, league, club or national team.
 
-<figure><img src="../.gitbook/assets/guide-indexes.jpg" alt="Football player indexes with their level, 7-day change, funding, next match, and Long and Short buttons"><figcaption><p>Football player indexes</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-indexes.jpg" alt="Football player indexes with their level, 7-day change, funding, next match, and Long and Short buttons"><figcaption><p>Football player indexes</p></figcaption></figure></div>
 
 | Column | What it shows |
 | --- | --- |
@@ -23,7 +27,7 @@ Select **Indexes**. You can search by name, club or league, or filter by country
 
 Select a player to see their chart and recent matches. Each counted match moves the index 5% of the way toward the player's match score.
 
-<figure><img src="../.gitbook/assets/guide-index.jpg" alt="A player's form index, chart, market price, premium, daily funding and trading ticket"><figcaption><p>A player's index</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index.jpg" alt="A player's form index, chart, market price, premium, daily funding and trading ticket"><figcaption><p>A player's index</p></figcaption></figure></div>
 
 * **Form index** measures the player's form. Trading doesn't change it.
 * **Market price** is moved by trading. When a match moves the index, the market price moves by the same percentage.
@@ -37,7 +41,7 @@ Select a player to see their chart and recent matches. Each counted match moves 
 4. Check the entry price, margin, fee, exposure, funding and liquidation level.
 5. Choose a **price limit** of **0.5%, 1% or 2%**, then open your position.
 
-<figure><img src="../.gitbook/assets/guide-index-ticket.jpg" alt="A ticket for a 2× long on Lamine Yamal with 100 coins, a 1% price limit, and its entry price, worst price, margin, fee, exposure, funding and liquidation margin price"><figcaption><p>Check the details before you trade</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index-ticket.jpg" alt="A ticket for a 2× long on Lamine Yamal with 100 coins, a 1% price limit, and its entry price, worst price, margin, fee, exposure, funding and liquidation margin price"><figcaption><p>Check the details before you trade</p></figcaption></figure></div>
 
 The **price limit** is how far the price can move from the entry price shown. If your order can't fill within it, it doesn't fill at all. **Worst price** is the furthest price your order can fill at.
 
@@ -68,7 +72,7 @@ Adding margin lowers the risk of liquidation but puts more coins at risk. The si
 2. Enter at least **1 coin**.
 3. Check the new leverage and liquidation level, then confirm.
 
-<figure><img src="../.gitbook/assets/guide-index-add-margin.jpg" alt="Adding 25 coins to a 2× long, which lowers its leverage to 1.6× and moves its liquidation level from 40.32 to 30.19"><figcaption><p>Adding 25 coins to a long position</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index-add-margin.jpg" alt="Adding 25 coins to a 2× long, which lowers its leverage to 1.6× and moves its liquidation level from 40.32 to 30.19"><figcaption><p>Adding 25 coins to a long position</p></figcaption></figure></div>
 
 In this example, leverage falls to 1.6×, and the liquidation level moves from 40.32 to 30.19. The position is still labelled **2× Long**.
 
@@ -80,7 +84,7 @@ You can close a whole position while trading is open. On the index page:
 2. Check about how many coins you'll get back and how far the price can move. If it moves further than that first, nothing closes.
 3. Select **Confirm close**, or **Keep it open** to cancel.
 
-<figure><img src="../.gitbook/assets/guide-index-close.jpg" alt="Confirming the close of a 2× long for about 124 coins, with Confirm close and Keep it open buttons"><figcaption><p>Check the amount before you close</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index-close.jpg" alt="Confirming the close of a 2× long for about 124 coins, with Confirm close and Keep it open buttons"><figcaption><p>Check the amount before you close</p></figcaption></figure></div>
 
 In this example, 125 coins had gone into the position, including the added margin. Closing it returned 124 coins, a loss of about 1 coin. The price had barely moved, so almost all of the loss was the opening and closing fees.
 

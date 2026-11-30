@@ -1,3 +1,7 @@
+---
+icon: star
+---
+
 # Community Rewards
 
 SVM community members are rewarded for their loyalty, commitment and contributions.

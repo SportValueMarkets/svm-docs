@@ -1,3 +1,7 @@
+---
+icon: gift
+---
+
 # Points, Missions and Referrals
 
 {% hint style="info" %}
@@ -6,7 +10,7 @@ Screenshots show our test app. Some features and figures may be different in the
 
 Points reward what you do on SVM. They're separate from coins, and you can't trade with them. Sign in and go to [Rewards](https://www.sportvalue.app/rewards).
 
-<figure><img src="../.gitbook/assets/guide-rewards.jpg" alt="Rewards page with a points balance and ways to earn points"><figcaption><p>Your points and ways to earn more</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-rewards.jpg" alt="Rewards page with a points balance and ways to earn points"><figcaption><p>Your points and ways to earn more</p></figcaption></figure></div>
 
 ## Earn points
 
@@ -22,7 +26,7 @@ Other activities may also earn points. Check the app for current offers.
 
 Missions are on the **Earn** tab, and completed ones are marked **Done**. They may change, so check the app for the latest list.
 
-<figure><img src="../.gitbook/assets/guide-missions.jpg" alt="Five missions: four to do, and Place a trade marked Done"><figcaption><p>Missions in the test app, with <strong>Place a trade</strong> complete</p></figcaption></figure>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-missions.jpg" alt="Five missions: four to do, and Place a trade marked Done"><figcaption><p>Missions in the test app, with <strong>Place a trade</strong> complete</p></figcaption></figure></div>
 
 When we took this screenshot, the missions were:
 

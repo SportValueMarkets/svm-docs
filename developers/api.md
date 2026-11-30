@@ -1,3 +1,7 @@
+---
+icon: code
+---
+
 # API
 
 SVM has two ways for developers and AI tools to read sports and market data.

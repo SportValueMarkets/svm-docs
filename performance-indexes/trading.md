@@ -1,3 +1,7 @@
+---
+icon: arrow-trend-up
+---
+
 # Long and Short Trading
 
 ### Choose a side

@@ -1,3 +1,7 @@
+---
+icon: bullhorn
+---
+
 # Ambassador Program
 
 ## **Welcome to the SVM Ambassador Program**

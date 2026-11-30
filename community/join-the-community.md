@@ -1,3 +1,7 @@
+---
+icon: comments
+---
+
 # Join the Community
 
 ## Communication Channels and Social Media

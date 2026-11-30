@@ -1,3 +1,7 @@
+---
+icon: landmark
+---
+
 # Governance
 
 The SVM DAO will give the community a voice across **Predictions, Performance Indexes and Player Tokens**. It will be controlled by $SVM holders, who will need to stake their tokens to vote.

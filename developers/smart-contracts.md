@@ -1,5 +1,6 @@
 ---
 description: Smart contract addresses for Player Tokens on Base
+icon: file-contract
 ---
 
 # Smart Contracts

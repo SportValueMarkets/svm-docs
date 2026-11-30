@@ -1,3 +1,7 @@
+---
+icon: ranking-star
+---
+
 # Scoring and Payouts
 
 Real-world performance will be used to calculate player token rewards. It won't directly set a token's price.

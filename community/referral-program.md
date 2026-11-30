@@ -1,3 +1,7 @@
+---
+icon: share-nodes
+---
+
 # Referral Program
 
 Invite your friends to SVM. For each referral that qualifies, **you'll get 1,000 points and your friend will get 1,000 points**.

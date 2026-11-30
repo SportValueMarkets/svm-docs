@@ -1,3 +1,7 @@
+---
+icon: coins
+---
+
 # Overview
 
 ### 🏅 Back the athlete
