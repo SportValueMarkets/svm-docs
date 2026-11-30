@@ -1,0 +1,21 @@
+root: ./
+
+structure:
+  readme: README.md
+  summary: SUMMARY.md
+
+redirects:
+  getting-started/how-it-works: user-guide/coins-and-free-to-play.md
+  getting-started/creating-an-account-on-svm-free: user-guide/create-an-account.md
+  getting-started/creating-an-account-on-svm-pro: user-guide/create-an-account.md
+  getting-started/finding-players: user-guide/trade-player-indexes.md
+  getting-started/buying-players: player-tokens/trading-tokens.md
+  getting-started/selling-players: player-tokens/trading-tokens.md
+  getting-started/portfolio: user-guide/manage-your-portfolio.md
+  getting-started/payouts: player-tokens/scoring-and-payouts.md
+  getting-started/leaderboard: user-guide/leaderboards.md
+  getting-started/sport-stats: user-guide/player-team-and-match-stats.md
+  getting-started/rewards-and-how-to-win: user-guide/points-missions-and-referrals.md
+  core-concepts/token-issuance: player-tokens/token-issuance.md
+  core-concepts/trading-tokens: player-tokens/trading-tokens.md
+  core-concepts/scoring-and-payouts: player-tokens/scoring-and-payouts.md

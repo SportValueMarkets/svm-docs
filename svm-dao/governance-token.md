@@ -1,11 +1,25 @@
 # Governance Token
 
-SVM token holders have voting rights (see DAO governance). SVM tokens need to be staked in order to vote (staked SVM tokens are called veSVM). Staked SVM tokens also receive a percentage of the protocol revenue (see Protocol > Economics section)
+**$SVM** will be the governance and utility token for the SVM ecosystem. It will connect **Predictions, Performance Indexes and Player Tokens**.
 
-<br>
+{% hint style="info" %}
+$SVM is part of our future vision. This page isn't an offer to sell tokens. The final design will be published after it has been approved and reviewed.
+{% endhint %}
 
-SVM token is also an utility token:
+### Governance
 
-* Staked SVM tokens will provide discount in fees (-30%)
-* SVM tokens are earned not only by staking but from referrals, bug bounties, voting and other community incentives
-* SVM token is also offered to users depositing into vaults (liquidity mining program)
+$SVM holders will need to stake their tokens to vote. Staked $SVM tokens will be called **veSVM**. Voters will help decide SVM's future across all three products. See [Governance](governance.md).
+
+### Utility
+
+The plan for staked $SVM includes:
+
+* voting rights
+* a share of protocol revenue from SVM's products
+* lower SVM fees, where this can be offered
+
+People will also be able to earn $SVM through community incentives, such as staking, referrals, bug bounties and voting. A liquidity mining program is planned for users who deposit into vaults. This will be separate from the vault that holds traders' collateral for Performance Indexes.
+
+See [Economics](../core-concepts/economics.md) for how the three products will support the ecosystem. Exact amounts and percentages will be decided later. Revenue, rewards and the value of $SVM won't be guaranteed.
+
+$SVM won't be required to trade. Using one of SVM's products or earning points won't by itself create a right to receive $SVM.

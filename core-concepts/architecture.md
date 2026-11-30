@@ -1,50 +1,49 @@
 # Architecture
 
-<figure><img src="../.gitbook/assets/SVT_protocol.drawio.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app will connect Predictions, Performance Indexes and Player Tokens to their markets, shared data, rewards and future DAO"><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
 
-**Player Tokens**
+One app will bring all three products together, but each product will run its market in a different way.
 
-These are the tokens representing the players. They are ERC20 compatible, fixed supply fungible tokens. They can be traded in any exchange and bridged to any network, because they are fully owned by the token holders.<br>
+### SVM app
 
-**Issuance Contract**
+The SVM app will provide one account, portfolio and rewards system. Free-to-play coins will be kept separate from real money. For real money, users will be able to connect a wallet or have one made for them.
 
-This is the contract that is responsible for the issuance of new tokens. It is using a Bonding curve mechanism to sell the tokens. Not all tokens are sold. Some are kept in the treasury and added as liquidity in the DEX Liquidity pool.<br>
+### Predictions
 
-**Token Vault**
+SVM will connect fans to Polymarket's sports markets. For real money, Polymarket will match trades, settle markets and decide results, using the Polygon network. Free-to-play trades will use Polymarket's live prices and results, but they won't be sent to Polymarket.
 
-The token vault is where player tokens are staked. Token that are staked are eligible for performance based payouts. The payout amount is calculated and provided by the rewards pool. There is one vault instance per player token contract
+### Performance Indexes
 
+**Index service:** This will use match scores to move each index.
 
+**Trading engine:** This will process trades, funding, liquidation and limits for each index market.
 
-**Scoring**
+**Index vaults:** A vault for each sport will hold traders' collateral and pay out positions. Real-money trading is planned to use USDC, with vault movements recorded publicly on Base.
 
-This is the logic that creates a score for each player from the Oracle data. This score is communicated to the rewards pool in order to calculate the rewards given to each player token.<br>
+### Player Tokens
 
-**Oracles**
+**Player Tokens:** These will be ERC-20 tokens with limited minting. They will start on Base and may be made available on other networks later. Holders will be able to use compatible wallets and exchanges.
 
-Oracles are services connecting the blockchain to the external world. A single oracle comes with a centralisation risk, therefore a decentralised oracle service such as Chainlink \[5] will be used.
+**Issuance Contract:** This will manage the first token sale through a bonding curve. Not all tokens will be sold. The treasury will keep some, including tokens that can be used to provide liquidity on a DEX.
 
+**Mint Gateway:** This will limit how many new tokens can be minted each week. It will support the weekly mint and burn.
 
+**Token Vault (future):** This will hold staked player tokens. Staked tokens may qualify for performance bonuses. There will be one vault for each player token contract.
 
-**Stats Providers**
+**Rewards Pool (future):** This will pay staking bonuses. It may be funded by the treasury, staking fees and liquidity fees, depending on the final plan.
 
-Real life events and player statistics are needed by the protocol. These are provided by specialised companies. There has to be an integration between the Oracle and the stats provider.
+**DEX:** After the bonding curve, tokens will trade on decentralized exchanges, starting with Uniswap. Over time, we plan to add more exchanges and networks.
 
+### Shared services
 
+**Stats Providers:** Specialized companies will supply real-world events and player statistics.
 
-**Treasury**
+**Scoring:** This will turn statistics into match scores. The scores will be used for Performance Indexes and Player Token rewards. They won't decide Prediction results.
 
-This is the DAO treasury account that is funded by fees and also stores the newly issued tokens before they are supplied to the DEX.
+**Oracles (future):** Oracles connect blockchains to the outside world. Relying on a single oracle would create a centralization risk, so the plan is to use a decentralized service such as Chainlink. Polymarket will continue to use its own process to resolve its markets.
 
+**Points and rewards:** One points system will connect trading, missions, referrals, leaderboards and community activity.
 
+### $SVM, the DAO and the treasury
 
-**Rewards Pool**
-
-The rewards pool is a contract used to pay payouts to staked tokens in the vault. It is funded from the treasury, the player vault fees and the liquidity provision fees paid by the DEX.
-
-
-
-**DEX**
-
-This is a decentralised exchange where tokens can be traded on a secondary market. In time, the tokens will be listed on multiple exchanges on multiple networks.
-
+In the future, $SVM holders will help guide SVM's part of all three products through the [DAO](../svm-dao/governance.md). The DAO treasury will hold its share of protocol revenue and help fund the ecosystem. Traders' collateral will be kept separate.

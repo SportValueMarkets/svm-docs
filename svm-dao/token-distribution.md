@@ -1,17 +1,11 @@
 # Token Distribution
 
-The governance tokens (SVM) are distributed to different groups of holders. The initial SVM token supply is fixed at 1,000,000,000. This amount may be reduced over time through token burning. The tokens are also locked and follow a vesting schedule. This is to ensure the right incentives and to prevent early investors or founders from dumping all their tokens at once (sometimes referred as rug pull). Different groups have different locking and vesting schedules.
+$SVM will be distributed to different groups of holders. The planned maximum supply is **1,000,000,000 $SVM**. Burning tokens may reduce the supply over time.
 
-The vesting and locking is actually enforced by smart contracts on chain, rather than on paper, and thus guaranteeing full transparency and enforceability of those rules.
+Tokens will be locked and released over time under a vesting schedule. This will help create the right incentives and prevent early investors or founders from selling all their tokens at once (sometimes referred to as a rug pull). Each group will have its own lock-up and vesting schedule.
 
+Smart contracts will enforce these rules on-chain, so anyone will be able to check them.
 
+### Vesting schedule
 
-This page will contain the token vesting and release schedule.
-
-
-
-<br>
-
-
-
-<br>
+The groups, allocations, lock-up periods and release dates will be published here after they have been approved and reviewed.
