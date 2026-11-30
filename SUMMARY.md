@@ -7,27 +7,31 @@
 * [What is SVM](overview/what-is-svm.md)
 * [Vision](overview/vision.md)
 
-## Getting Started
+## Predictions
 
-* [How It Works](getting-started/how-it-works.md)
-* [Creating An Account on SVM Free](getting-started/creating-an-account-on-svm-free.md)
-* [Creating an Account on SVM Pro](getting-started/creating-an-account-on-svm-pro.md)
-* [Finding Players](getting-started/finding-players.md)
-* [Buying Players](getting-started/buying-players.md)
-* [Portfolio](getting-started/portfolio.md)
-* [Selling Players](getting-started/selling-players.md)
-* [Payouts](getting-started/payouts.md)
-* [Leaderboard](getting-started/leaderboard.md)
-* [Sport Stats](getting-started/sport-stats.md)
-* [Rewards and How to Win](getting-started/rewards-and-how-to-win.md)
+* [Overview](predictions/overview.md)
+* [How It Will Work](predictions/how-it-will-work.md)
+* [What's Next](predictions/whats-next.md)
+
+## Performance Indexes
+
+* [Overview](performance-indexes/overview.md)
+* [Player Indexes](performance-indexes/player-indexes.md)
+* [Team Indexes](performance-indexes/team-indexes.md)
+* [Long and Short Trading](performance-indexes/trading.md)
+
+## Player Tokens
+
+* [Overview](player-tokens/overview.md)
+* [Token Issuance](player-tokens/token-issuance.md)
+* [Trading Tokens](player-tokens/trading-tokens.md)
+* [Scoring and Payouts](player-tokens/scoring-and-payouts.md)
+* [Points, Mint and Burn, and Staking](player-tokens/rewards.md)
 
 ## Core Concepts
 
 * [Overview](core-concepts/overview.md)
 * [Architecture](core-concepts/architecture.md)
-* [Token Issuance](core-concepts/token-issuance.md)
-* [Scoring and Payouts](core-concepts/scoring-and-payouts.md)
-* [Trading Tokens](core-concepts/trading-tokens.md)
 * [Economics](core-concepts/economics.md)
 
 ## SVM DAO
@@ -35,6 +39,20 @@
 * [Governance Token](svm-dao/governance-token.md)
 * [Governance](svm-dao/governance.md)
 * [Token Distribution](svm-dao/token-distribution.md)
+
+## User Guide
+
+* [Create an Account](user-guide/create-an-account.md)
+* [Coins and Free to Play](user-guide/coins-and-free-to-play.md)
+* [Modes and Wallets](user-guide/modes-and-wallets.md)
+* [Trade Predictions](user-guide/trade-predictions.md)
+* [Trade Player Indexes](user-guide/trade-player-indexes.md)
+* [Trade Team Indexes](user-guide/trade-team-indexes.md)
+* [Trade Player Tokens](user-guide/trade-player-tokens.md)
+* [Manage Your Portfolio](user-guide/manage-your-portfolio.md)
+* [Leaderboards](user-guide/leaderboards.md)
+* [Points, Missions and Referrals](user-guide/points-missions-and-referrals.md)
+* [Player, Team and Match Stats](user-guide/player-team-and-match-stats.md)
 
 ## Developers
 
