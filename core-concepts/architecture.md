@@ -4,13 +4,20 @@ icon: sitemap
 
 # Architecture
 
-<figure><picture><source srcset="../.gitbook/assets/svm-ecosystem-dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app will connect Predictions, Performance Indexes and Player Tokens to their markets, shared data, rewards and future DAO"></picture><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
+<figure><picture><source srcset="../.gitbook/assets/svm-ecosystem-dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app, the first operator, will list Predictions, Performance Indexes, Player Tokens and planned markets, each run in the protocol, with shared protocol services and a future DAO that governs the protocol"></picture><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
 
-One app will bring all three products together, but each product will run its market in a different way.
+SVM will be built in two layers that can be run apart:
 
-### SVM app
+* **The protocol** is the infrastructure: the contracts of each market, the vaults that hold traders' collateral, settlement from SVM's scoring and sports data, and the rules for listings, fees and risk. The [SVM DAO](../svm-dao/governance.md) will govern it.
+* **The operator** runs the venue on top: the SVM app, accounts and identity checks (KYC), support, marketing and market making. SVM, the company, will be the first operator, and others will be able to run a venue on the same protocol.
 
-The SVM app will provide one account, portfolio and rewards system. Free-to-play coins will be kept separate from real money. For real money, users will be able to connect a wallet or have one made for them.
+Today SVM, the company, runs both layers. One account will trade every market SVM lists, and each market will run in its own way, as set out below.
+
+### SVM app: the first operator
+
+The SVM app will provide one account, portfolio and rewards system for every market. Free-to-play coins will be kept separate from real money. For real money, users will be able to connect a wallet or have one made for them.
+
+**Points and rewards:** One points system will connect trading, missions, referrals, leaderboards and community activity across every market.
 
 ### Predictions
 
@@ -38,7 +45,7 @@ SVM will connect fans to Polymarket's sports markets. For real money, Polymarket
 
 **DEX:** After the bonding curve, tokens will trade on decentralized exchanges, starting with Uniswap. Over time, we plan to add more exchanges and networks.
 
-### Shared services
+### Shared protocol services
 
 **Stats Providers:** Specialized companies will supply real-world events and player statistics.
 
@@ -46,8 +53,8 @@ SVM will connect fans to Polymarket's sports markets. For real money, Polymarket
 
 **Oracles (future):** Oracles connect blockchains to the outside world. Relying on a single oracle would create a centralization risk, so the plan is to use a decentralized service such as Chainlink. Polymarket will continue to use its own process to resolve its markets.
 
-**Points and rewards:** One points system will connect trading, missions, referrals, leaderboards and community activity.
+**Market rules:** The protocol will set the rules for listing a market, its fees and its risk limits. The DAO will govern them.
 
 ### $SVM, the DAO and the treasury
 
-In the future, $SVM holders will help guide SVM's part of all three products through the [DAO](../svm-dao/governance.md). The DAO treasury will hold its share of protocol revenue and help fund the ecosystem. Traders' collateral will be kept separate.
+In the future, $SVM holders will govern the protocol, SVM's part of every market, through the [DAO](../svm-dao/governance.md). Operators will run the venue on top of it. The DAO treasury will hold its share of protocol revenue and help fund the ecosystem. Traders' collateral will be kept separate.
