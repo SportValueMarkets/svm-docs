@@ -10,31 +10,31 @@ These answers explain our vision. To see what you can use today, go to the [User
 
 ### What is SVM?
 
-Sport Value Market (SVM) will be one trading venue for sport: one place to trade what you believe about a match, a player or a club, from one account. Predictions, Performance Indexes and Player Tokens will be its first markets.
+Sport Value Market (SVM) will be one trading venue for sport: one place to trade what you believe about a match, a player or a club, from one account. Its first products will be our Performance Indexes and Sport Tokens, with Predictions listed beside them.
 
-### Is SVM one product or three?
+### Is SVM one app or several?
 
-Neither. SVM will be one venue, and one account will trade every market it lists. A new market will be a listing on the venue, not a separate app or a new sign-up.
+One venue. One account will trade our own products and the products SVM lists from third parties. A new product will be a listing on the venue, not a separate app or a new sign-up.
 
-### Will SVM list more markets?
+### Will SVM list more products?
 
-Yes. Fan tokens, player props, more leagues and parlays are planned. Each will open on the account you already have.
+Yes. Team tokens, player props, more leagues and parlays are planned, and fan tokens and other products from third parties. Each will open on the account you already have.
 
 ### How will the first markets be different?
 
 * **Predictions** will be about a result. You will trade Yes or No on who will win.
 * **Performance Indexes** will be about form. You will go long or short on how a player or team is performing.
-* **Player Tokens** will be about an athlete. You will buy, hold and sell a token linked to them.
+* **Sport Tokens** will be about an athlete or a team. You will buy, hold and sell a token linked to them.
 
 ### Is this a game of chance?
 
-Each market will work differently. Sports knowledge can help you make decisions, but sport is always uncertain and no result is guaranteed. Prediction prices will depend on the market and the result. Index prices will depend on form and trading. Player Token prices will depend on supply and demand, generally driven by player performance and sentiment. Rewards will depend on player performance and the reward rules.
+Each market will work differently. Sports knowledge can help you make decisions, but sport is always uncertain and no result is guaranteed. Prediction prices will depend on the market and the result. Index prices will depend on form and trading. Sport Token prices will depend on supply and demand, generally driven by player performance and sentiment. Rewards will depend on player performance and the reward rules.
 
 Laws are different in each country. Check the [Terms of Use](https://www.sportvalue.app/terms) and your local rules.
 
 ### Will I be able to play for free?
 
-Yes. Free to play will include Predictions and Performance Indexes, using coins that cost nothing and have no cash value. Player Tokens will be for real money only. Contests may have an entry fee, which will be shown before you enter.
+Yes. Free to play will include Predictions and Performance Indexes, using coins that cost nothing and have no cash value. Sport Tokens will be for real money only. Contests may have an entry fee, which will be shown before you enter.
 
 ### Will SVM be available in every country?
 
@@ -46,7 +46,7 @@ Yes, if you trade with real money:
 
 * A Prediction could lose the full amount you put into it.
 * An index position could lose all its margin, including any you add.
-* A Player Token's price could fall, possibly to zero.
+* A Sport Token's price could fall, possibly to zero.
 
 You could also lose a contest's entry fee. Coins have no cash value, so trading with them won't cost you money.
 
@@ -64,7 +64,7 @@ Players will be scored using real match statistics and rules similar to fantasy 
 
 ### Who will decide the results?
 
-Polymarket's resolution process will decide them. SVM and its DAO won't decide the results.
+Each prediction market's rules will say how its result is decided. Where SVM lists a market from another venue, that venue's process will decide it, not SVM or its DAO.
 
 ### Will I be able to sell before the result?
 
@@ -84,7 +84,7 @@ No. Leverage will be optional, and you will be able to choose 1×. Higher levera
 
 Real-money trading in USDC is planned where it is legally allowed. First, we need to complete the legal review, contract audit and key-security work. There is no launch date.
 
-## Player Tokens
+## Sport Tokens
 
 ### How will token prices be set?
 
@@ -98,9 +98,9 @@ Holders of top-performing players' tokens who qualify will be able to earn point
 
 No. Each token is planned to start with 100 million tokens. After that, new tokens can be minted within a weekly limit. Burning will reduce the supply. See [Token Issuance](../player-tokens/token-issuance.md).
 
-### Will I own part of the athlete?
+### Will I own part of the athlete or the team?
 
-No. A Player Token won't give you ownership of an athlete or a right to any of their income. It also doesn't mean that the athlete, their team or their league endorses SVM.
+No. A Sport Token won't give you ownership of an athlete or a club, or a right to any of their income. It also doesn't mean that the athlete, the club or their league endorses SVM.
 
 ### Why use blockchain?
 

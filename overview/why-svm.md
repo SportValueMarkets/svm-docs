@@ -29,7 +29,7 @@ Our [Performance Indexes](../performance-indexes/overview.md) will price perform
 
 **The Problem:** There are billions of sports fans globally who generate immense value for leagues and networks, yet they have absolutely zero financial stake in the players, teams, or outcomes. They buy the merchandise and watch the ads, but remain nothing more than spectators.&#x20;
 
-**How We Solve It:** We will transform passive viewers into active participants and owners. On one venue, fans will be able to call results with Predictions, trade form with Performance Indexes, and back athletes with Player Tokens. Together with a skill-based competition platform, this will let fans capture the value they create. When the athletes whose tokens you hold perform, you will be able to earn real rewards. You won’t just cheer anymore; you’ll participate.
+**How We Solve It:** We will transform passive viewers into active participants and owners. On one venue, fans will be able to trade form with Performance Indexes, back athletes and teams with Sport Tokens, and call results with Predictions. Together with a skill-based competition platform, this will let fans capture the value they create. When the athletes whose tokens you hold perform, you will be able to earn real rewards. You won’t just cheer anymore; you’ll participate.
 
 ### 2. Flawed Fantasy Sports: Opaque Data & Slow Rewards
 
@@ -37,19 +37,19 @@ Our [Performance Indexes](../performance-indexes/overview.md) will price perform
 
 **How We Solve It:** We will fix this with total transparency and instant gratification. Scores and competitions will be powered by real-world, verified data from official providers (like Opta and Sport Radar). Instead of waiting months, users will enjoy a continuous reward loop - earning points and other rewards weekly.
 
-### 3. The Predatory, Restricted Betting Industry
+### 3. Restricted Betting, Built-In Margins
 
-**The Problem:** Traditional sports betting is geographically restricted by massive regulatory red tape. Worse, it is inherently zero-sum and rigged: you bet, you lose, and the house wins.&#x20;
+**The Problem:** Traditional sports betting is restricted country by country, and the bookmaker sets the odds, with its margin built into every price.
 
-**How We Solve It:** With Player Tokens, we will replace zero-sum gambling with positive-sum economics. By utilizing a _no-downside staking_ model, users will not risk losing their principal tokens to enter. This describes how staking is designed: the market price of a token can still fall.
+**How We Solve It:** SVM will be a trading venue with published rules and fees. Prices will come from traders and, for Performance Indexes, from published scoring. With Sport Tokens, we will replace zero-sum gambling with positive-sum economics. By utilizing a _no-downside staking_ model, users will not risk losing their principal tokens to enter. This describes how staking is designed: the market price of a token can still fall.
 
-Predictions and Performance Indexes will work differently. They will have clear rules, and each market's pages will explain how you can make or lose money.
+Performance Indexes and Predictions will work differently. They will have clear rules, and each product's pages will explain how you can make or lose money.
 
 ### 4. Unsustainable Web3 Speculation
 
-**The Problem:** Most Web3 and crypto gaming models are built on unsustainable tokenomics - high Fully Diluted Valuations (FDV), low float, and inflationary emissions. They are often pump-and-dump schemes disguised as games, designed to use retail players as exit liquidity.&#x20;
+**The Problem:** Most Web3 and crypto gaming models are built on unsustainable tokenomics: inflationary emissions, and insiders free to sell as soon as a token launches. They are often pump-and-dump schemes disguised as games, designed to use retail players as exit liquidity.&#x20;
 
-**How We Solve It:** We are building for infinite replayability and long-term utility. Our tokenomics are designed to create a real economic flywheel, where protocol revenue from every market SVM lists will feed into buybacks, liquidity pools, burns, and staker rewards. Every new athlete tokenized will launch a fresh campaign, driving organic, sustainable demand rather than fleeting hype.
+**How We Solve It:** We are building for infinite replayability and long-term utility. Our tokenomics are designed to create a real economic flywheel, where protocol revenue from every market SVM lists will feed into buybacks, liquidity pools, burns, and staker rewards. Every new athlete or team tokenized will launch a fresh campaign, driving organic, sustainable demand rather than fleeting hype. The $SVM held by the team and investors will be locked and released over time, under a vesting schedule enforced on-chain - see [Token Distribution](../svm-dao/token-distribution.md).
 
 ### 5. The Complexity of Financial Trading
 

@@ -4,7 +4,7 @@ icon: gem
 
 # Governance Token
 
-**$SVM** will be the governance and utility token for the SVM ecosystem. It will connect every market SVM lists, starting with **Predictions, Performance Indexes and Player Tokens**.
+**$SVM** will be the governance and utility token for the SVM ecosystem. It will connect every market SVM lists, starting with **Performance Indexes, Sport Tokens and Predictions**.
 
 {% hint style="info" %}
 $SVM is part of our future vision. This page isn't an offer to sell tokens. The final design will be published after it has been approved and reviewed.

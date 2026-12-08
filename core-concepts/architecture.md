@@ -4,7 +4,7 @@ icon: sitemap
 
 # Architecture
 
-<figure><picture><source srcset="../.gitbook/assets/svm-ecosystem-dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app, the first operator, will list Predictions, Performance Indexes, Player Tokens and planned markets, each run in the protocol, with shared protocol services and a future DAO that governs the protocol"></picture><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
+<figure><picture><source srcset="../.gitbook/assets/svm-ecosystem-dark.png" media="(prefers-color-scheme: dark)"><img src="../.gitbook/assets/svm-ecosystem.png" alt="The SVM app, the first operator, will trade SVM's own Performance Indexes and Sport Tokens, run in the protocol, list Predictions and planned products beside them, with shared protocol services and a future DAO that governs the protocol"></picture><figcaption><p>Our vision for the SVM ecosystem</p></figcaption></figure>
 
 SVM will be built in two layers that can be run apart:
 
@@ -21,7 +21,7 @@ The SVM app will provide one account, portfolio and rewards system for every mar
 
 ### Predictions
 
-SVM will connect fans to Polymarket's sports markets. For real money, Polymarket will match trades, settle markets and decide results, using the Polygon network. Free-to-play trades will use Polymarket's live prices and results, but they won't be sent to Polymarket.
+Prediction markets will trade from the same account as every other product. Where SVM lists a third party's markets, that venue will match real-money trades, settle markets and decide results under its own rules. Free-to-play trades will use its live prices and results, but they won't be sent to it.
 
 ### Performance Indexes
 
@@ -31,15 +31,15 @@ SVM will connect fans to Polymarket's sports markets. For real money, Polymarket
 
 **Index vaults:** A vault for each sport will hold traders' collateral and pay out positions. Real-money trading is planned to use USDC, with vault movements recorded publicly on Base.
 
-### Player Tokens
+### Sport Tokens
 
-**Player Tokens:** These will be ERC-20 tokens with limited minting. They will start on Base and may be made available on other networks later. Holders will be able to use compatible wallets and exchanges.
+**Sport Tokens:** These will be ERC-20 tokens with limited minting: one for each athlete SVM lists to start with, and later one for each team. They will start on Base and may be made available on other networks later. Holders will be able to use compatible wallets and exchanges.
 
 **Issuance Contract:** This will manage the first token sale through a bonding curve. Not all tokens will be sold. The treasury will keep some, including tokens that can be used to provide liquidity on a DEX.
 
 **Mint Gateway:** This will limit how many new tokens can be minted each week. It will support the weekly mint and burn.
 
-**Token Vault (future):** This will hold staked player tokens. Staked tokens may qualify for performance bonuses. There will be one vault for each player token contract.
+**Token Vault (future):** This will hold staked sport tokens. Staked tokens may qualify for performance bonuses. There will be one vault for each sport token contract.
 
 **Rewards Pool (future):** This will pay staking bonuses. It may be funded by the treasury, staking fees and liquidity fees, depending on the final plan.
 
@@ -49,12 +49,12 @@ SVM will connect fans to Polymarket's sports markets. For real money, Polymarket
 
 **Stats Providers:** Specialized companies will supply real-world events and player statistics.
 
-**Scoring:** This will turn statistics into match scores. The scores will be used for Performance Indexes and Player Token rewards. They won't decide Prediction results.
+**Scoring:** This will turn statistics into match scores. The scores will be used for Performance Indexes and Sport Token rewards.
 
-**Oracles (future):** Oracles connect blockchains to the outside world. Relying on a single oracle would create a centralization risk, so the plan is to use a decentralized service such as Chainlink. Polymarket will continue to use its own process to resolve its markets.
+**Oracles (future):** Oracles connect blockchains to the outside world. Relying on a single oracle would create a centralization risk, so the plan is to use a decentralized service such as Chainlink. Third-party venues will keep their own processes for resolving their markets.
 
 **Market rules:** The protocol will set the rules for listing a market, its fees and its risk limits. The DAO will govern them.
 
 ### $SVM, the DAO and the treasury
 
-In the future, $SVM holders will govern the protocol, SVM's part of every market, through the [DAO](../svm-dao/governance.md). Operators will run the venue on top of it. The DAO treasury will hold its share of protocol revenue and help fund the ecosystem. Traders' collateral will be kept separate.
+In the future, $SVM holders will govern the protocol, SVM's part of every product, through the [DAO](../svm-dao/governance.md). Operators will run the venue on top of it. The DAO treasury will hold its share of protocol revenue and help fund the ecosystem. Traders' collateral will be kept separate.

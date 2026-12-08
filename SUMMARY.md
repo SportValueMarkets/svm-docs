@@ -7,12 +7,6 @@
 * [What is SVM](overview/what-is-svm.md)
 * [Vision](overview/vision.md)
 
-## Predictions
-
-* [Overview](predictions/overview.md)
-* [How It Will Work](predictions/how-it-will-work.md)
-* [What's Next](predictions/whats-next.md)
-
 ## Performance Indexes
 
 * [Overview](performance-indexes/overview.md)
@@ -20,13 +14,19 @@
 * [Team Indexes](performance-indexes/team-indexes.md)
 * [Long and Short Trading](performance-indexes/trading.md)
 
-## Player Tokens
+## Sport Tokens
 
 * [Overview](player-tokens/overview.md)
 * [Token Issuance](player-tokens/token-issuance.md)
 * [Trading Tokens](player-tokens/trading-tokens.md)
 * [Scoring and Payouts](player-tokens/scoring-and-payouts.md)
 * [Points, Mint and Burn, and Staking](player-tokens/rewards.md)
+
+## Predictions
+
+* [Overview](predictions/overview.md)
+* [How It Will Work](predictions/how-it-will-work.md)
+* [What's Next](predictions/whats-next.md)
 
 ## Core Concepts
 
