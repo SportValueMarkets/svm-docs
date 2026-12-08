@@ -14,25 +14,25 @@ It’s not just about Web3 tech. It’s about flipping the entire model of sport
 
 ## 🔭 Our Long-Term Vision
 
-**Sport Value Market (SVM)** will be a trading venue for sport: one place where a fan trades what they believe about sport, from one account. SVM is the venue, not a set of products. The markets are what it lists, and the list will grow:
+**Sport Value Market (SVM)** will be a trading venue for sport: one place where a fan trades what they believe about sport, from one account. SVM is the venue: it will trade our own products and list other companies' products beside them, and the list will grow:
 
-| Market | What will be traded | Listing |
+| Product | What will be traded | Listing |
 | --- | --- | --- |
+| [**Performance indexes**](../performance-indexes/overview.md) | A player's or a club's form, held long or short | First |
+| [**Sport tokens**](../player-tokens/overview.md) | Tokens for athletes and teams, whose price will move with trader demand, which performance can influence | Athletes first; teams planned |
 | [**Game predictions**](../predictions/overview.md) | A match's result or a season's outcome - who wins, priced Yes and No | First |
-| [**Player and team performance**](../performance-indexes/overview.md) | A player's or a club's form, through performance indexes held long or short | First |
-| [**Player performance tokens**](../player-tokens/overview.md) | A token per athlete, whose price will move with trader demand, which the athlete's performance can influence | First |
-| **Fan tokens** | The tokens clubs issue to their supporters | Planned |
 | **Player props, more leagues and parlays** | More markets on matches, players and competitions | Planned |
+| **Fan tokens** | The tokens clubs issue to their supporters | Planned |
 | **Others** | Further sports markets and sports-related assets, as SVM lists them | Planned |
 
-What SVM will list comes from two places:
+What SVM will trade comes from two places:
 
-* **Third-party markets and assets**, listed in SVM and traded through it - Polymarket's prediction markets, on Polygon, to start with.
-* **SVM's own markets** - the player and team performance indexes, and player performance tokens, starting on Base. More networks may follow.
+* **Our own products** - performance indexes and sport tokens, priced and settled from SVM's own scoring and sports data, on SVM's protocol. They start on Base, and more networks may follow.
+* **Third parties' products**, listed in SVM and traded through it - prediction markets to start with, and fan tokens.
 
-A new market will be a listing on the venue, not a new product. It will trade from the same account, wallet, portfolio and rewards as every other market, and reach every trader already on SVM.
+Every product, ours or a third party's, will be a listing on the venue. It will trade from the same account, wallet, portfolio and rewards as every other, and reach every trader already on SVM.
 
-One account will have two modes. **Free to play** will use coins that cost nothing, with no wallet and no deposit. **Real money** will use a wallet the user connects or has made for them, where it is legally allowed. Free to play will offer predictions and performance indexes. Player tokens will be for real money only.
+One account will have two modes. **Free to play** will use coins that cost nothing, with no wallet and no deposit. **Real money** will use a wallet the user connects or has made for them, where it is legally allowed. Free to play will offer performance indexes and predictions. Sport tokens will be for real money only.
 
 ## 🧱 Two Layers: the Protocol and the Operator
 
@@ -48,7 +48,7 @@ Where a market requires a licence, the operator will hold one or won't serve tha
 
 ## 🏛️ Our Core Principles
 
-* **One Venue**: Every market on one account. Each new market will be a listing that reaches every trader already on SVM.
+* **One Venue**: Every product on one account. Each new product will be a listing that reaches every trader already on SVM.
 * **Transparency**: Powered by the blockchain, all transactions, scoring data, and reward mechanisms will be public, immutable, and easily verifiable by anyone.
 * **Sustainability**: Built for the long term. Our tokenomics will be mathematically sound and driven by real-world athletic performance, governed by strict, transparent smart contracts rather than unlimited, inflationary emissions.
 * **Community-Driven**: The SVM protocol will be owned by its users. Through our DAO, key decisions, treasury allocations, and protocol upgrades will be voted on by governance token holders. No single operator will control the protocol: operators will run venues on it, and the DAO will govern it.

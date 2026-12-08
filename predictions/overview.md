@@ -6,7 +6,7 @@ icon: bullseye
 
 ### 🎯 Call the result
 
-Predictions will let fans trade Yes or No on sports outcomes: who wins a match, a title or a season. They will sit in the same app and account as Performance Indexes and Player Tokens.
+Predictions will let fans trade Yes or No on sports outcomes: who wins a match, a title or a season. They will sit in the same app and account as Performance Indexes and Sport Tokens.
 
 SVM plans to bring in **Polymarket's sports markets** and build the sports experience around them. Fans will be able to find a game, see each outcome's chance, explore the players and teams behind it, and trade from one place.
 

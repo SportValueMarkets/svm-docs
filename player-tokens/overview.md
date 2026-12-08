@@ -4,9 +4,11 @@ icon: coins
 
 # Overview
 
-### 🏅 Back the athlete
+### 🏅 Back the athlete or the team
 
-Our goal is for every professional athlete to have a **Player Token**: an ERC-20 token that fans will be able to buy, sell and hold. Player Tokens will trade for real money, using USDC. They will start on Base, and more networks may follow.
+Our goal is for every professional athlete, and every team, to have a **Sport Token**: an ERC-20 token that fans will be able to buy, sell and hold. **Player Tokens**, for athletes, will come first. **Team Tokens** are planned, and their rules will be published before they launch. The pages in this section describe Player Tokens.
+
+Sport Tokens will trade for real money, using USDC. They will start on Base, and more networks may follow.
 
 **It's not betting.** There will be no odds, no house, no losing ticket. You will hold a token, and when your athlete plays well, you will earn rewards if you qualify. The market will be perpetual, so it can keep running for as long as the athlete plays.
 
