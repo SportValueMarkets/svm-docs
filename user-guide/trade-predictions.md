@@ -6,10 +6,6 @@ icon: bullseye
 
 Use coins to trade Yes or No on a sports result. Check that **Free to play** is selected at the top of the page.
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 ## Find a game
 
 Select **Games**, then choose a sport or league. You can also switch between **Games**, **Live**, **Futures** and **Fixtures**, or search for a game.

@@ -6,10 +6,6 @@ icon: person-running
 
 Use coins to trade a football player's form. Go **long** if you expect the price to rise, or **short** if you expect it to fall. Check that **Free to play** is selected at the top of the page.
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 ## Find a player
 
 Select **Indexes**. You can search by name, club or league, or filter by country, league, club or national team.
@@ -55,8 +51,8 @@ In football, trading pauses **90 minutes before kickoff**. It reopens after the 
 
 ### Funding
 
-* **Live app:** funding is charged once per match, when trading pauses. The most a position can be charged is **2% of its value at the index** per match.
-* **Test app:** some indexes charge funding at a daily rate instead. It builds up over time, and the ticket shows **Funding per day**. Indexes that haven't switched still charge it once per match.
+* **Per-match funding:** most indexes charge funding once per match, when trading pauses. The most a position can be charged is **2% of its value at the index** per match.
+* **Daily funding:** some indexes charge funding at a daily rate instead. It builds up over time, and the ticket shows **Funding per day**.
 
 If the market price has been above the index on average, long positions pay. If it has been below, short positions pay. The other side receives the funding, but never more than was paid.
 
@@ -92,8 +88,8 @@ In this example, 125 coins had gone into the position, including the added margi
 
 A position can be closed automatically, or **liquidated**, if its remaining value falls to **5% of its size**. You'll get a margin call if a check finds it at 8% or lower, before liquidation.
 
-* **Live app:** the check uses the index, after a match is applied or funding is charged. Liquidation closes the whole position.
-* **Test app, on indexes with daily funding:** the check uses a price that follows the market but stays within 5% of the index. It runs after each trade and every minute. A position may be reduced in parts, but a large loss can close all of it. Before a match, positions above **3×** are reduced to 3×. The ticket shows the **Liquidation margin price**.
+* **On indexes with per-match funding:** the check uses the index, after a match is applied or funding is charged. Liquidation closes the whole position.
+* **On indexes with daily funding:** the check uses a price that follows the market but stays within 5% of the index. It runs after each trade and every minute. A position may be reduced in parts, but a large loss can close all of it. Before a match, positions above **3×** are reduced to 3×. The ticket shows the **Liquidation margin price**.
 
 A large move could liquidate your position without warning.
 

@@ -42,13 +42,8 @@ Depending on the program, you may be rewarded for:
 * Voting
 * Finding bugs
 
-## What's Planned for Points
+## Using Your Points
 
-In the future, we plan to let people use reward points to:
+In real money mode, you can spend points on **reward packs**: sealed packs of player tokens, sent to your Trading wallet when you open them. Points will also count toward a future $SVM airdrop.
 
-* get player tokens or token packs
-* raise their loyalty level
-* take part in a future $SVM airdrop
-* win prizes
-
-These are plans, so points don't guarantee a token, airdrop or prize. We'll publish the rules, including who can take part, before each option opens.
+Points don't guarantee a token, airdrop or prize. We publish the rules, including who can take part, before each one opens.

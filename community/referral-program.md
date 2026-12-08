@@ -26,4 +26,4 @@ Invite your friends to SVM. For each referral that qualifies, **you'll get 1,000
 * Suspended accounts and referrals that don't pass our anti-abuse checks don't qualify.
 * If a referral doesn't qualify, neither of you will get the bonus.
 
-Other referral rewards may have their own rules. See [Community Rewards](community-rewards.md) for what we're planning for points.
+Other referral rewards may have their own rules. See [Community Rewards](community-rewards.md) for how to use your points.

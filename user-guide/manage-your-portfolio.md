@@ -4,10 +4,6 @@ icon: briefcase
 
 # Manage Your Portfolio
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 Your portfolio shows your balances, positions and history. Sign in, then go to [Portfolio](https://www.sportvalue.app/portfolio).
 
 ## Free to play
@@ -53,4 +49,4 @@ Choose **History** to see each change to your coins and your balance after it. Y
 
 Where Real money mode is available, it has its own portfolio. If you don't have a Polymarket wallet, you'll be asked to set one up. See [Modes and Wallets](modes-and-wallets.md).
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio-real-money.png" alt="Real money portfolio asking the user to set up their wallets"><figcaption><p>Real money portfolio before wallet setup, in the test app</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio-real-money.png" alt="Real money portfolio asking the user to set up their wallets"><figcaption><p>Real money portfolio before wallet setup</p></figcaption></figure></div>

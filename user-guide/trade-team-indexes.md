@@ -6,10 +6,6 @@ icon: people-group
 
 Team indexes let you go **long** or **short** on a football team's form, using coins.
 
-{% hint style="info" %}
-Shown in our test app. Team indexes may not be available in the live app yet.
-{% endhint %}
-
 ## Find a team
 
 Select **Indexes**, then **Teams**. You can search by team or league, or filter by league.

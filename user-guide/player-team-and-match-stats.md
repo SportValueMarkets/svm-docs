@@ -6,10 +6,6 @@ icon: chart-simple
 
 You can use SVM's stats without an account.
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 ## Players
 
 Search for a player, or select one in the app, then open **Profile**. You'll find their details, performance and match history. For performance, choose **Week**, **Month**, **Year** or **All time**.

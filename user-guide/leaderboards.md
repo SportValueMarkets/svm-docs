@@ -4,10 +4,6 @@ icon: trophy
 
 # Leaderboards
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 See how your coin trading compares with other players. Go to [Leaderboard](https://www.sportvalue.app/compete), then choose **All time** or **This week**.
 
 | Leaderboard | How players are ranked |

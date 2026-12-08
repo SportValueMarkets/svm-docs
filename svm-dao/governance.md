@@ -6,7 +6,7 @@ icon: landmark
 
 The SVM DAO will govern the **SVM protocol**: the infrastructure under every market SVM lists, starting with **Performance Indexes, Sport Tokens and Predictions**. It will be controlled by $SVM holders, who will need to stake their tokens to vote.
 
-The DAO won't run the venue. Operators will run it on top of the protocol, starting with SVM, the company. See [Vision](../overview/vision.md).
+The DAO won't run the venue. Operators run it on top of the protocol, starting with SVM, the company. See [Vision](../overview/vision.md).
 
 ### How it will work
 

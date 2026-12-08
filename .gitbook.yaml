@@ -21,3 +21,5 @@ redirects:
   core-concepts/token-issuance: player-tokens/token-issuance.md
   core-concepts/trading-tokens: player-tokens/trading-tokens.md
   core-concepts/scoring-and-payouts: player-tokens/scoring-and-payouts.md
+  predictions/how-it-will-work: predictions/how-it-works.md
+  predictions/whats-next: predictions/overview.md
