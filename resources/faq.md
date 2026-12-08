@@ -10,9 +10,17 @@ These answers explain our vision. To see what you can use today, go to the [User
 
 ### What is SVM?
 
-Sport Value Market (SVM) is a trading app for sports markets and sports-related digital assets. It will bring Predictions, Performance Indexes and Player Tokens together in one app and one account.
+Sport Value Market (SVM) will be one trading venue for sport: one place to trade what you believe about a match, a player or a club, from one account. Predictions, Performance Indexes and Player Tokens will be its first markets.
 
-### How will the three products be different?
+### Is SVM one product or three?
+
+Neither. SVM will be one venue, and one account will trade every market it lists. A new market will be a listing on the venue, not a separate app or a new sign-up.
+
+### Will SVM list more markets?
+
+Yes. Fan tokens, player props, more leagues and parlays are planned. Each will open on the account you already have.
+
+### How will the first markets be different?
 
 * **Predictions** will be about a result. You will trade Yes or No on who will win.
 * **Performance Indexes** will be about form. You will go long or short on how a player or team is performing.
@@ -20,7 +28,7 @@ Sport Value Market (SVM) is a trading app for sports markets and sports-related 
 
 ### Is this a game of chance?
 
-Each product will work differently. Sports knowledge can help you make decisions, but sport is always uncertain and no result is guaranteed. Prediction prices will depend on the market and the result. Index prices will depend on form and trading. Player Token prices will depend on supply and demand, generally driven by player performance and sentiment. Rewards will depend on player performance and the reward rules.
+Each market will work differently. Sports knowledge can help you make decisions, but sport is always uncertain and no result is guaranteed. Prediction prices will depend on the market and the result. Index prices will depend on form and trading. Player Token prices will depend on supply and demand, generally driven by player performance and sentiment. Rewards will depend on player performance and the reward rules.
 
 Laws are different in each country. Check the [Terms of Use](https://www.sportvalue.app/terms) and your local rules.
 
@@ -30,7 +38,7 @@ Yes. Free to play will include Predictions and Performance Indexes, using coins 
 
 ### Will SVM be available in every country?
 
-No. Each product will be available only where the law and the Terms allow. You can't use a VPN to get around location rules.
+No. Each market will be available only where the law and the Terms allow. You can't use a VPN to get around location rules.
 
 ### Could I lose money?
 
@@ -44,7 +52,7 @@ You could also lose a contest's entry fee. Coins have no cash value, so trading 
 
 ### Which sports and leagues will be covered?
 
-Our goal is to cover all sports. European football has always been the most popular game in the world, so it's a key focus. We will add major leagues and competitions as data and markets become available. Each product may cover different sports.
+Our goal is to cover all sports. European football has always been the most popular game in the world, so it's a key focus. We will add major leagues and competitions as data and markets become available. Each market may cover different sports.
 
 Some leagues are more difficult than others. In the future, the community will vote on how the scoring system should reflect this.
 
@@ -102,13 +110,18 @@ Blockchain and tokenization can also give power to a community organized as a DA
 
 ## $SVM and the DAO
 
-### Who will own SVM?
+### Who will own and run SVM?
 
-An engineering team builds SVM's software. Our goal is for the project to be owned by the community, with the DAO appointing the team and guiding SVM's part of all three products.
+An engineering team builds SVM's software. SVM will run in two layers:
+
+* **The protocol:** each market's contracts, the vaults, settlement and the rules for listings, fees and risk. Our goal is for the community to own it, with the DAO governing it and appointing the team.
+* **The operator:** the business that runs the venue on top, with the app, accounts, support and market making. SVM, the company, will be the first operator, and others will be able to join.
+
+Today SVM, the company, runs both layers. Control of the protocol will move to the DAO in published steps.
 
 ### Will I need $SVM to trade?
 
-No. $SVM is planned as a governance and utility token. You won't need it to use the three products.
+No. $SVM is planned as a governance and utility token. You won't need it to trade any market on SVM.
 
 ### Can I get $SVM with my points?
 

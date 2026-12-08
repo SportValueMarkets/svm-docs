@@ -4,7 +4,7 @@ icon: scale-balanced
 
 # Economics
 
-Our goal is one economy that connects Predictions, Performance Indexes and Player Tokens. Fees SVM earns from all three products will support the protocol, its community and the $SVM economy.
+Our goal is one economy across the venue: every market SVM lists, starting with Predictions, Performance Indexes and Player Tokens. Fees from every market will support the protocol, its community and the $SVM economy.
 
 {% hint style="info" %}
 This page describes our plans. Final amounts and percentages will be published after they have been approved and reviewed. Revenue, rewards and returns are not guaranteed.
@@ -15,6 +15,7 @@ This page describes our plans. Final amounts and percentages will be published a
 * **Predictions:** SVM's fees on eligible real-money trades. Polymarket's own fees will remain separate.
 * **Performance Indexes:** trading fees from real-money trading in USDC, where available
 * **Player Tokens:** trading fees, staking fees and part of the proceeds from the weekly mint and burn
+* **New listings:** fees from the markets SVM lists later, such as fan tokens and player props
 * **Liquidity:** fees earned from liquidity the treasury provides
 * **Treasury:** yield from using available funds in third-party DeFi protocols. This can also lead to losses.
 
@@ -25,7 +26,9 @@ Free-to-play coins have no cash value, so fees paid in coins won't create protoc
 * **DAO treasury:** to fund operations, development and community projects
 * **$SVM stakers:** through the planned revenue-sharing program
 * **$SVM burns:** to reduce the supply of $SVM
-* **Liquidity and growth:** to support new products and healthy markets
+* **Liquidity and growth:** to support new listings and healthy markets
+
+Fees will be shared between the protocol and the operators that run the venue on it. The split will be decided later.
 
 ### Player Token rewards
 

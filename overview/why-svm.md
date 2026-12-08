@@ -6,13 +6,30 @@ icon: question
 
 > **Sports are massive. Crypto is revolutionary. But something is still broken.**
 
+## 📈 Two Markets, One Venue
+
+Fans already trade sport's results. Sport's value has barely begun to trade. SVM will bring both together on one venue.
+
+* **Trading on results.** Sports prediction markets trade an estimated **$375–450 billion a year**. Kalshi and Polymarket trade about $45–50 billion a month between them, and sport is roughly three quarters of that.
+* **Sport's value.** Tokenised real-world assets passed **$38 billion** in September 2026, but sport has barely been tokenised. What a fan can hold on-chain is mostly fan tokens, which give access, perks and a vote but don't change when a player has a great season. **Performance, which sport produces every match, isn't tokenised at all.** SVM's performance markets will price it.
+
+{% hint style="info" %}
+These are third-party estimates from late 2026. Trackers disagree, so treat them as orders of magnitude. Prediction volumes come from Exploding Topics, VIP-Grinders, Sacra, Pew Research and SGI Europe. The figures on sport's value come from our article [Sport is enormous. Its tokenised market barely exists](https://www.linkedin.com/pulse/sport-enormous-its-tokenised-market-barely-exists-sportvalue-rzaze/) (1 October 2026), which lists its sources.
+{% endhint %}
+
+Our [Performance Indexes](../performance-indexes/overview.md) will price performance by three rules:
+
+* **A published underlying:** scoring rules anyone can read, applied to each match's statistics. See the [Scoring Matrix](../resources/scoring-matrix.md).
+* **No expiry:** the final whistle won't close a position, so you will be able to hold one through a season.
+* **From pitch to price by rule:** only counted matches will move an index, by a published formula.
+
 ## 🚫 The Problems We’re Solving <a href="#the-problems-were-solving" id="the-problems-were-solving"></a>
 
 ### 1. The Passive Fandom Trap
 
 **The Problem:** There are billions of sports fans globally who generate immense value for leagues and networks, yet they have absolutely zero financial stake in the players, teams, or outcomes. They buy the merchandise and watch the ads, but remain nothing more than spectators.&#x20;
 
-**How We Solve It:** We will transform passive viewers into active participants and owners. Fans will be able to call results with Predictions, trade form with Performance Indexes, and back athletes with Player Tokens. Together with a skill-based competition platform, this will let fans capture the value they create. When the athletes whose tokens you hold perform, you will be able to earn real rewards. You won’t just cheer anymore; you’ll participate.
+**How We Solve It:** We will transform passive viewers into active participants and owners. On one venue, fans will be able to call results with Predictions, trade form with Performance Indexes, and back athletes with Player Tokens. Together with a skill-based competition platform, this will let fans capture the value they create. When the athletes whose tokens you hold perform, you will be able to earn real rewards. You won’t just cheer anymore; you’ll participate.
 
 ### 2. Flawed Fantasy Sports: Opaque Data & Slow Rewards
 
@@ -26,13 +43,13 @@ icon: question
 
 **How We Solve It:** With Player Tokens, we will replace zero-sum gambling with positive-sum economics. By utilizing a _no-downside staking_ model, users will not risk losing their principal tokens to enter. This describes how staking is designed: the market price of a token can still fall.
 
-Predictions and Performance Indexes will work differently. They will have clear rules, and each product's page will explain how you can make or lose money.
+Predictions and Performance Indexes will work differently. They will have clear rules, and each market's pages will explain how you can make or lose money.
 
 ### 4. Unsustainable Web3 Speculation
 
 **The Problem:** Most Web3 and crypto gaming models are built on unsustainable tokenomics - high Fully Diluted Valuations (FDV), low float, and inflationary emissions. They are often pump-and-dump schemes disguised as games, designed to use retail players as exit liquidity.&#x20;
 
-**How We Solve It:** We are building for infinite replayability and long-term utility. Our tokenomics are designed to create a real economic flywheel, where protocol revenue from all three products will feed into buybacks, liquidity pools, burns, and staker rewards. Every new athlete tokenized will launch a fresh campaign, driving organic, sustainable demand rather than fleeting hype.
+**How We Solve It:** We are building for infinite replayability and long-term utility. Our tokenomics are designed to create a real economic flywheel, where protocol revenue from every market SVM lists will feed into buybacks, liquidity pools, burns, and staker rewards. Every new athlete tokenized will launch a fresh campaign, driving organic, sustainable demand rather than fleeting hype.
 
 ### 5. The Complexity of Financial Trading
 
@@ -44,7 +61,7 @@ Fans will be able to learn Predictions and Performance Indexes for free with coi
 
 #### 🚀 The Result? <a href="#the-result" id="the-result"></a>
 
-A new asset class. A global protocol. A sport-native fan economy.
+One venue for sport. A new asset class. A global protocol. A sport-native fan economy.
 
 And a revolution in what it means to support a Sport Star.
 
