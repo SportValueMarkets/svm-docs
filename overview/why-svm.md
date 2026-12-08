@@ -35,7 +35,7 @@ Our [Performance Indexes](../performance-indexes/overview.md) will price perform
 
 **The Problem:** Traditional fantasy sports platforms suffer from delayed, opaque, or disputed scoring systems. Furthermore, their reward structures are incredibly top-heavy, forcing users to wait months for a payout that only benefits the top 1% of players.&#x20;
 
-**How We Solve It:** We will fix this with total transparency and instant gratification. Scores and competitions will be powered by real-world, verified data from official providers (like Opta and Sport Radar). Instead of waiting months, users will enjoy a continuous reward loop - earning points and other rewards weekly.
+**How We Solve It:** We will fix this with total transparency and instant gratification. Scores and competitions will be powered by real-world, verified match statistics from sports data providers. Instead of waiting months, users will enjoy a continuous reward loop - earning points and other rewards weekly.
 
 ### 3. Restricted Betting, Built-In Margins
 
@@ -53,7 +53,7 @@ Performance Indexes and Predictions will work differently. They will have clear 
 
 ### 5. The Complexity of Financial Trading
 
-**The Problem:** Retail trading, especially in crypto, is a hostile environment where 98.5% of users lose money. It requires fighting against complex charts, technical analysis (TA), leverage, and market manipulation. It simply isn't built for normal users.&#x20;
+**The Problem:** Retail trading, especially in crypto, is a hostile environment where most users lose money. It requires fighting against complex charts, technical analysis (TA), leverage, and market manipulation. It simply isn't built for normal users.&#x20;
 
 **How We Solve It:** We will offer an accessible, alternative asset class: sports performance. You won't need to read candlestick charts or time the market to win here. We prioritize simplicity over speculation. Fans will be able to back the athletes they know and believe in, and earn performance rewards driven by verifiable, real-world athletic achievements.
 
