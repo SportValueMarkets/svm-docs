@@ -4,7 +4,7 @@ icon: face-thinking
 
 # What is SVM
 
-> **Sport Value Market (SVM)** is a trading venue for sport: one place where a fan trades what they believe about sport - a match, a player, a club - from one account.
+**Sport Value Market (SVM)** is a trading venue for sport: one place where a fan trades what they believe about sport — a match, a player, a club — from one account. The venue trades SVM's own products, and lists third parties' products beside them.
 
 Fans create much of sport's value and hold none of it: they watch, buy and cheer, with no upside. SVM turns that passion into participation. Fans become traders, owners and early backers of the athletes and teams they believe in, on one venue. Every match, every player, every club, in one place.
 
@@ -12,7 +12,7 @@ This page explains what you can trade on SVM, how a trade works from sign-up to 
 
 ## 🧭 One Venue, Many Products
 
-The venue trades SVM's own products, and lists third parties' products beside them:
+The products on the venue:
 
 | Product | What is traded | Whose |
 | --- | --- | --- |
