@@ -6,7 +6,7 @@ coverY: 0
 
 # Welcome
 
-Welcome to [Sport Value Market](https://www.sport.exchange/) **(SVM)** - one trading venue for sport. Fans trade what they believe about a match, a player or a club, from one account.
+**[Sport Value Market](https://www.sport.exchange/) (SVM)** is a trading venue for sport: one place where a fan trades what they believe about sport — a match, a player, a club — from one account. The venue trades SVM's own products, and lists third parties' products beside them.
 
 {% hint style="info" %}
 New to SVM? The [User Guide](user-guide/create-an-account.md) shows you how to sign up and make your first trade.
@@ -14,7 +14,7 @@ New to SVM? The [User Guide](user-guide/create-an-account.md) shows you how to s
 
 ### **What is SVM in a Nutshell?**
 
-SVM is the venue. It trades our own products and lists other companies' products beside them:
+Three products, one account:
 
 <table data-view="cards"><thead><tr><th></th><th></th><th></th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td><h4><i class="fa-chart-line">:chart-line:</i></h4></td><td><strong>Performance Indexes</strong></td><td>Trade form. Go long or short on how a player or a team is performing.</td><td><a href="performance-indexes/overview.md">overview.md</a></td></tr><tr><td><h4><i class="fa-coins">:coins:</i></h4></td><td><strong>Sport Tokens</strong></td><td>Back the athlete. Hold a token linked to an athlete, with rewards linked to how they actually perform on the pitch, court, or track.</td><td><a href="player-tokens/overview.md">overview.md</a></td></tr><tr><td><h4><i class="fa-bullseye">:bullseye:</i></h4></td><td><strong>Predictions</strong></td><td>Call the result. Trade Yes or No on who wins a match or a season.</td><td><a href="predictions/overview.md">overview.md</a></td></tr></tbody></table>
 
