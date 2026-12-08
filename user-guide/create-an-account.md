@@ -4,10 +4,6 @@ icon: user-plus
 
 # Create an Account
 
-{% hint style="info" %}
-Screenshots show our test app. Some features and figures may be different in the live app.
-{% endhint %}
-
 You need an SVM account to trade, keep a portfolio and earn points. You can look around the app without one.
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-home.jpg" alt="SVM home page with a featured game, upcoming games and the Sign up button"><figcaption><p>The SVM home page</p></figcaption></figure></div>

@@ -7,14 +7,14 @@ icon: coins
 Player Tokens trade in USDC, in **Real money** mode. They aren't available with coins.
 
 {% hint style="warning" %}
-Shown in our test app, using **test USDC with no real value**. The prices are examples, and Player Tokens may not be available in the live app yet. When you trade with real money, you can lose what you spend.
+The prices shown are examples. When you trade with real money, you can lose what you spend.
 {% endhint %}
 
 ## Find a token
 
 Select **Real money** at the top of the page, then **Tokens**. You can search or use the filters to find a player.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-tokens.jpg" alt="Player tokens with filters, USDC prices, price changes, and Buy and Sell buttons"><figcaption><p>Player tokens in the test app</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-tokens.jpg" alt="Player tokens with filters, USDC prices, price changes, and Buy and Sell buttons"><figcaption><p>Player tokens</p></figcaption></figure></div>
 
 You can trade a token when **Buy** and **Sell** are shown. A dash means that the information isn't available.
 
@@ -22,7 +22,7 @@ You can trade a token when **Buy** and **Sell** are shown. A dash means that the
 
 Select a token to see its price, price changes, supply, market cap and chart. **Venue** shows where it trades: on a bonding curve or on Uniswap.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-token.jpg" alt="A player token page with its price, supply, market cap, chart and Buy or Sell ticket"><figcaption><p>A player token in the test app</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-token.jpg" alt="A player token page with its price, supply, market cap, chart and Buy or Sell ticket"><figcaption><p>A player token</p></figcaption></figure></div>
 
 ## Buy or sell
 

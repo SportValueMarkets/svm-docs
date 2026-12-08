@@ -20,13 +20,12 @@
 * [Token Issuance](player-tokens/token-issuance.md)
 * [Trading Tokens](player-tokens/trading-tokens.md)
 * [Scoring and Payouts](player-tokens/scoring-and-payouts.md)
-* [Points, Mint and Burn, and Staking](player-tokens/rewards.md)
+* [Holder Rewards](player-tokens/rewards.md)
 
 ## Predictions
 
 * [Overview](predictions/overview.md)
-* [How It Will Work](predictions/how-it-will-work.md)
-* [What's Next](predictions/whats-next.md)
+* [How It Works](predictions/how-it-works.md)
 
 ## Core Concepts
 

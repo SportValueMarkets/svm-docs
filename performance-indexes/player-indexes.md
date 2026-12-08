@@ -4,11 +4,11 @@ icon: person-running
 
 # Player Indexes
 
-A player index will follow an athlete's form using their match scores.
+A player index follows an athlete's form using their match scores.
 
-### How it will move
+### How it moves
 
-After each counted match, the index will move **10% of the way** toward the player's match score:
+After each counted match, the index moves **10% of the way** toward the player's match score:
 
 **New index = old index + 10% × (match score − old index)**
 
@@ -17,22 +17,22 @@ After each counted match, the index will move **10% of the way** toward the play
 | 40 | 100 | 46 |
 | 40 | 10 | 37 |
 
-A single great match will nudge the index. A run of great matches will move it further.
+A single great match nudges the index. A run of great matches moves it further.
 
-### The planned rules
+### The rules
 
-* Each sport will have its own [scoring rules](../resources/scoring-matrix.md), so scores from different sports can't be compared.
-* A new index will use up to 60 past matches, so that it starts with the player's recent form.
-* Each counted match will move the index once. It will be added only when the data is ready.
-* Where a sport provides playing-time data, a player must play for the match to count. Sitting on the bench won't lower their index.
-* The index won't fall below 1. There will be no limit on how far one match can move it.
-* Corrections made after a match has been applied won't change the index.
-* A change to an index's scoring speed or minimum level won't move the index by itself. It will apply from the index's next counted match.
+* Each sport has its own [scoring rules](../resources/scoring-matrix.md), so scores from different sports can't be compared.
+* A new index uses up to 60 past matches, so that it starts with the player's recent form.
+* Each counted match moves the index once. It is added only when the data is ready.
+* Where a sport provides playing-time data, a player must play for the match to count. Sitting on the bench doesn't lower their index.
+* The index can't fall below 1. There is no limit on how far one match can move it.
+* Corrections made after a match has been applied don't change the index.
+* A change to an index's scoring speed or minimum level doesn't move the index by itself. It applies from the index's next counted match.
 
-### Which players will have one
+### Which players have one
 
-We plan to start with each supported sport's top performers and expand from there. We want every player listed on SVM to have an index when there is enough reliable data.
+Each week, SVM lists the top 100 players in each sport by fantasy score over the past year, and the top 10 in each football league it covers. Players aren't delisted for dropping out of the ranking.
 
-Some sports may need different rules or may not be a good fit. For example, MMA fighters compete too rarely for this approach to show their form reliably.
+Some sports aren't a good fit. For example, MMA fighters compete too rarely for an index to show their form reliably.
 
-Match scores will come from real-world statistics. Data may be late or contain mistakes, so every index will show the matches that moved it.
+Match scores come from real-world statistics. Data may be late or contain mistakes, so every index shows the matches that moved it.

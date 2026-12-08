@@ -20,4 +20,4 @@ Each player token and bonding curve has its own address. Some earlier tokens wer
 Always check a contract's address before you use it. A listing here doesn't mean that a contract has been audited, that a token is available to trade, or that SVM or the athlete recommends it.
 {% endhint %}
 
-Performance Indexes don't have a real-money contract on Base mainnet yet. We'll add its address here when it launches. Predictions use Polymarket's contracts, so see Polymarket's documentation for those addresses.
+Predictions use Polymarket's contracts, so see Polymarket's documentation for those addresses.
