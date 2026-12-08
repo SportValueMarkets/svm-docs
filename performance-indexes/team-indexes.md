@@ -10,12 +10,12 @@ A team index will follow how well a team performs **compared with what was expec
 
 1. **Score the team.** The scores of the players who play will be combined and adjusted to a per-player figure. The match result will count once for the whole team.
 2. **Set the expected score.** This will take into account the team's current index, the opponent's strength and home advantage.
-3. **Move the index.** It will rise when the team does better than expected and fall when it does worse. The change will be **5% of the difference** between the two scores.
+3. **Move the index.** It will rise when the team does better than expected and fall when it does worse. The change will be **10% of the difference** between the two scores.
 
 | Team's index | Expected score | Team's score | New index |
 | ---: | ---: | ---: | ---: |
-| 50 | 48 | 58 | 50.5 |
-| 50 | 48 | 38 | 49.5 |
+| 50 | 48 | 58 | 51 |
+| 50 | 48 | 38 | 49 |
 
 This means a team could win and still see its index fall if it plays worse than expected. A strong performance in defeat could make it rise.
 

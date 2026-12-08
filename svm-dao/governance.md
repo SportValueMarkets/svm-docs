@@ -34,7 +34,7 @@ For each market:
 | **Player Tokens** | New tokens, and proposed changes to minting, rewards, fees and liquidity |
 | **New listings** | Which markets to list next, such as fan tokens and player props, and their rules |
 
-Some decisions may also need legal, security or risk checks. Votes won't decide a match score or change a trade that has already happened. They won't change the scoring speed or minimum level of an index that is already listed. Polymarket will keep control of its own markets, rules and resolutions.
+Some decisions may also need legal, security or risk checks. Votes won't decide a match score or change a trade that has already happened. A change to the scoring speed or minimum level of an index that is already listed won't move the index by itself. It will apply from the index's next counted match. Polymarket will keep control of its own markets, rules and resolutions.
 
 ### Treasury
 
