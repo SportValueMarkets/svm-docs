@@ -24,7 +24,7 @@ Select a team to see its chart, market price, league average and recent league m
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-team-index.jpg" alt="A team's form index with its chart, market price, league average, last match score and trading ticket"><figcaption><p>A team's index</p></figcaption></figure></div>
 
-The index compares the team's performance with what was expected from the fixture. It moves by **5% of the difference**. Beating a weak team at home is worth less than beating a strong team away. Cup and European matches don't count.
+The index compares the team's performance with what was expected from the fixture. It moves by **10% of the difference**. Beating a weak team at home is worth less than beating a strong team away. Cup and European matches don't count.
 
 ## Place a trade
 

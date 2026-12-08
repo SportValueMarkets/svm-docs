@@ -8,14 +8,14 @@ A player index will follow an athlete's form using their match scores.
 
 ### How it will move
 
-After each counted match, the index will move **5% of the way** toward the player's match score:
+After each counted match, the index will move **10% of the way** toward the player's match score:
 
-**New index = old index + 5% × (match score − old index)**
+**New index = old index + 10% × (match score − old index)**
 
 | Old index | Match score | New index |
 | ---: | ---: | ---: |
-| 40 | 100 | 43 |
-| 40 | 10 | 38.5 |
+| 40 | 100 | 46 |
+| 40 | 10 | 37 |
 
 A single great match will nudge the index. A run of great matches will move it further.
 
@@ -27,7 +27,7 @@ A single great match will nudge the index. A run of great matches will move it f
 * Where a sport provides playing-time data, a player must play for the match to count. Sitting on the bench won't lower their index.
 * The index won't fall below 1. There will be no limit on how far one match can move it.
 * Corrections made after a match has been applied won't change the index.
-* An index's scoring speed and minimum level won't change after it is listed.
+* A change to an index's scoring speed or minimum level won't move the index by itself. It will apply from the index's next counted match.
 
 ### Which players will have one
 

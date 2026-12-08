@@ -25,7 +25,7 @@ Select **Indexes**. You can search by name, club or league, or filter by country
 
 ## Read an index
 
-Select a player to see their chart and recent matches. Each counted match moves the index 5% of the way toward the player's match score.
+Select a player to see their chart and recent matches. Each counted match moves the index 10% of the way toward the player's match score.
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index.jpg" alt="A player's form index, chart, market price, premium, daily funding and trading ticket"><figcaption><p>A player's index</p></figcaption></figure></div>
 
