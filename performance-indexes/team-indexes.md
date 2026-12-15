@@ -19,6 +19,10 @@ A team index follows how well a team performs **compared with what was expected 
 
 This means a team can win and still see its index fall if it plays worse than expected. A strong performance in defeat can make it rise.
 
+### During a match
+
+While a league match is being played, the index moves with each live update, and trading stays open. If an update can't be scored for a team, its index doesn't move and its trading pauses until it can. When the match is scored, the final result sets the level.
+
 ### The rules
 
 * Team indexes cover seven football leagues: the Premier League, La Liga, the Bundesliga, Serie A, Ligue 1, the Saudi Pro League and Brazil's Série A.

@@ -26,6 +26,6 @@ SVM is independent of Polymarket, and Polymarket doesn't sponsor or endorse it. 
 ### 🕹️ Two ways to play
 
 * **Free to play:** trade with coins that cost nothing and have no cash value.
-* **Real money:** trade on Polymarket from a wallet you control, where you are eligible and it is legally allowed.
+* **Real money:** trade on Polymarket from your Prediction wallet, which you control, where you are eligible and it is legally allowed.
 
 Next: [How It Works](how-it-works.md)

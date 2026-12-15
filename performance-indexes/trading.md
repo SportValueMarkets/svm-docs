@@ -13,7 +13,7 @@ You choose an amount, how much leverage to use and the worst price you'll accept
 
 ### Leverage
 
-Leverage is optional. The choices are **1×, 2×, 3× and 5×**, with lower limits for larger positions. A 3× position is about three times the size of your margin, which is the money backing it. **Leverage increases both gains and losses.**
+Leverage is optional. The choices are **1×, 2×, 3× and 5×**, with lower limits for larger positions: in football, 5× is available up to 2,500 of exposure, 3× up to 10,000 and 2× up to 20,000, and larger positions use 1×. A 3× position is about three times the size of your margin, which is the money backing it. **Leverage increases both gains and losses.**
 
 #### Example
 
@@ -29,27 +29,29 @@ You put 100 coins into a 3× long. The trading fee is 0.25% of the position's va
 
 The price change is from your entry price to your exit price. Funding isn't included, and amounts are rounded.
 
-### Match windows
+### During a match
 
-Trading on an index pauses before a match - 90 minutes before kickoff in football - and reopens after the match has been applied. If the data isn't ready in time, the match doesn't count and trading reopens. This stops people from trading on team news or a result before the index reflects it. You can't open or close a position during the pause, but you can still add margin.
+Football player and team indexes keep trading while their matches are played. The index moves with each live update of the match, and the final score sets its level once the match is scored.
+
+From 90 minutes before kickoff until the match is scored, new positions can use at most 3× leverage, and positions above 3× are reduced to 3× when this window opens, with no fee. Trading pauses only if the match data stops for 15 minutes or the match is stopped. You can't open or close a position during a pause, but you can still add margin, and funding and liquidation carry on.
 
 ### Funding
 
-Funding helps keep the market price close to the index. Traders on the side that has pushed the price away from the index pay funding. Traders on the other side receive it. The receiving side never gets more than the other side pays.
+Funding helps keep the market price close to the index. Traders on the side that has pushed the price away from the index pay funding. Traders on the other side receive it.
 
-Most indexes charge funding once per match, capped at 2% of a position's value at the index. Some indexes charge it at a daily rate instead, with a daily cap.
+Funding builds up every second, at a daily rate that depends on the premium: the gap between the market price and the index. It is capped at 0.29% of a position's exposure per day and settled when the position closes.
 
 ### Margin and liquidation
 
-If losses, fees and funding reduce your margin to 5% of your position's size, the position is closed. This is called **liquidation**. You get a margin call when a position gets close to that level, but a large move after a match can happen without warning.
+If losses, fees and funding reduce your margin to 5% of your position's size, the position is closed. This is called **liquidation**. You get a margin call when a position's value falls to 8% of its size, but a large move during a match can happen without warning.
 
-On indexes with daily funding, margin is checked against a price that follows the market but stays within 5% of the index, a position may be reduced in stages, and leverage above 3× is reduced before a match.
+Margin is checked against a price that follows the market, averaged over 15 minutes, but stays within 5% of the index. The check runs after every trade and every minute. A position is liquidated in parts, only as far as it needs to be, and each part pays a 1% fee to the sport's insurance fund. A large move can close the whole position at once.
 
 You can add margin to a position. **You can lose all the margin in a position, including any you add, but no more than that.**
 
 ### Protecting the market
 
-Each sport has a vault that holds traders' margin and pays out positions, with limits on each trader and on each side of a market. House capital and an insurance fund add protection. If those protections run out, some profitable positions may be closed early to cover a shortfall. This is called **auto-deleveraging**.
+Each sport has a vault that holds traders' margin and pays out positions, with limits on each trader and on each side of a market. House capital and an insurance fund, which receives liquidation fees and part of the trading fees, add protection. New positions pause while a sport's vault is short of capital or at its exposure limit, but closing still works. If those protections run out, some profitable positions may be closed early, or have part of their profit held back, to cover a shortfall. This is called **auto-deleveraging**. These protections apply to coins and real money alike.
 
 ### Real-money trading
 
@@ -63,7 +65,7 @@ Free to play and real money use the same trading rules, so you can learn with co
 ### Risks
 
 * Leverage, fees, funding and price changes can quickly reduce your margin.
-* You can't close a position while trading is paused for a match. One result could lead to liquidation.
+* You can't close a position while trading is paused during a match. The index can jump at a live update, which may come some minutes after the play on the pitch, and one update could lead to liquidation.
 * A large trade may get a worse price. Markets may also reach their limits, be paused or be removed.
 * Data can be late or wrong, and later corrections don't change an index.
 * Real-money trading also carries legal, smart-contract, stablecoin, network and wallet risks.

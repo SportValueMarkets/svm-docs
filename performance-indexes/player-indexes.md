@@ -19,6 +19,10 @@ After each counted match, the index moves **10% of the way** toward the player's
 
 A single great match nudges the index. A run of great matches moves it further.
 
+### During a match
+
+In football, the index also moves while the match is being played. At each live update, it moves 10% of the way from its level at kickoff toward the score the match is heading for: the player's points so far, the rest of the match at their current pace while they're on the pitch, and the likely result and clean sheet. A player who hasn't come on yet stays where they are, and a stopped match holds the level. When the match is scored, the final score sets the level, starting from the level at kickoff. If a match doesn't count for the player, the index goes back to its level at kickoff.
+
 ### The rules
 
 * Each sport has its own [scoring rules](../resources/scoring-matrix.md), so scores from different sports can't be compared.

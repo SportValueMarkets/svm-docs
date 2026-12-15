@@ -4,9 +4,11 @@ icon: gift
 
 # Points, Missions and Referrals
 
-Points reward what you do on SVM. They're separate from coins, and you can't trade with them. Sign in and go to [Rewards](https://www.sportvalue.app/rewards).
+Points reward what you do on SVM. They're separate from coins, you can't trade with them, and they have no cash value. Sign in and go to [Rewards](https://www.sportvalue.app/rewards), or select the gift icon in the header.
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-rewards.jpg" alt="Rewards page with a points balance and ways to earn points"><figcaption><p>Your points and ways to earn more</p></figcaption></figure></div>
+
+Your points balance also shows where you are on this week's leaderboard.
 
 ## Earn points
 
@@ -14,28 +16,34 @@ Points reward what you do on SVM. They're separate from coins, and you can't tra
 * **Trade every day:** get **10 points** for the first index position you open each day, whatever its size.
 * **Trade games with coins:** earn points when you buy or sell. The rate can change.
 * **Invite friends:** you and your friend each get **1,000 points** if the referral qualifies.
-* **Weekly leaderboard:** earn up to **1,000 points**.
+* **Weekly leaderboard:** earn up to **1,000 points**. See [Leaderboards](leaderboards.md#weekly-points).
+* **Missions:** earn points for each mission you complete.
+
+In Real money, trading player tokens and indexes, and holding top players' tokens, also earn points.
 
 Other activities may also earn points. Check the app for current offers.
 
 ## Missions
 
-Missions are on the **Earn** tab, and completed ones are marked **Done**. They may change, so check the app for the latest list.
+Missions are on the **Earn** tab, and on Home under **Next steps**. The tab shows how many you've done and how many points are left to earn, and completed missions are marked **Done**. A mission for the other mode is tagged **Free to play** or **Real money**, and opens in that mode.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-missions.jpg" alt="Five missions: four to do, and Place a trade marked Done"><figcaption><p>Missions, with <strong>Place a trade</strong> complete</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-missions.jpg" alt="Missions, with Place a trade marked Done"><figcaption><p>Missions, with <strong>Place a trade</strong> complete</p></figcaption></figure></div>
 
-When we took this screenshot, the missions were:
+Missions may change, so check the app for the latest list. When we wrote this page, a new account's missions included:
 
-| Mission | Points |
-| --- | ---: |
-| Win the leaderboard | 200 |
-| Refer a friend | 100 |
-| Achieve first profit by closing an index position | 75 |
-| Connect your X account | 50 |
-| Place an index trade | 50 |
+| Mission | What to do | Points |
+| --- | --- | ---: |
+| **Place a trade** | Go long or short on a player or team index | 50 |
+| **Achieve first profit** | Close an index position for more than you put in | 75 |
+| **Refer a friend** | Invite a friend with your referral code | 100 |
+| **Win the leaderboard** | Finish first on the weekly leaderboard | 200 |
+
+You'll get a notification, in the app and by email, when you complete a mission.
 
 ## Referrals and history
 
-Use the **Referrals** tab to find your invite link. The [Referral Program](../community/referral-program.md) explains the rules and limits. The **History** tab shows how your points balance has changed.
+Use the **Referrals** tab to find your invite link, and to see who has joined and whether their referral has paid. The [Referral Program](../community/referral-program.md) explains the rules and limits.
+
+The **History** tab shows how your points balance has changed. Choose **All**, **Earned** or **Spent**.
 
 You can also take part in campaigns on **Zealy** and **TaskOn**. See [Community Rewards](../community/community-rewards.md).

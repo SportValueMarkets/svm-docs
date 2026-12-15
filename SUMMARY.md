@@ -42,6 +42,7 @@
 ## User Guide
 
 * [Create an Account](user-guide/create-an-account.md)
+* [Get Around the App](user-guide/get-around-the-app.md)
 * [Coins and Free to Play](user-guide/coins-and-free-to-play.md)
 * [Modes and Wallets](user-guide/modes-and-wallets.md)
 * [Trade Predictions](user-guide/trade-predictions.md)
@@ -51,6 +52,7 @@
 * [Manage Your Portfolio](user-guide/manage-your-portfolio.md)
 * [Leaderboards](user-guide/leaderboards.md)
 * [Points, Missions and Referrals](user-guide/points-missions-and-referrals.md)
+* [Your Profile and Notifications](user-guide/your-profile-and-notifications.md)
 * [Player, Team and Match Stats](user-guide/player-team-and-match-stats.md)
 
 ## Developers
