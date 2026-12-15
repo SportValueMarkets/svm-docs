@@ -43,7 +43,7 @@ You can let an AI app, such as Claude or ChatGPT, read your SVM account through 
 
 ## Account & security
 
-You sign in with a 6-digit code emailed to you, or with Google. There's no password. If your account was created with a wallet, you sign in with that wallet.
+You sign in with a 6-digit code emailed to you, or with Google. There's no password. If your account was created with a wallet, you sign in with that wallet, and you can select **Add email** to add an email. See [Wallet-only accounts](create-an-account.md#wallet-only-accounts).
 
 Your wallets are here too. See [Modes and Wallets](modes-and-wallets.md#wallets).
 

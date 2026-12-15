@@ -32,7 +32,20 @@ If you already have an account with the same email address that Google has verif
 
 ### Wallet-only accounts
 
-An account created with a wallet has no email. It still gets 1,000 coins and missions, but you need an email to collect the welcome points and to enter prize contests.
+An account created with a wallet has no email. It still gets 1,000 coins and missions, but you need an email to collect the welcome points, enter prize contests, create your wallets and buy packs.
+
+To add one, open your profile, go to **Account & security** and select **Add email**. When the app asks for an email somewhere else, such as when you enter a contest, create your wallets, buy a pack or do the **Complete your profile** mission, it opens the same steps and brings you back to where you were:
+
+1. Enter your email and select **Email me a code**. Nothing changes until you enter the code.
+2. Enter the 6-digit code from the email and select **Confirm my email**.
+3. Your email is added. Your welcome points are paid, and a referral bonus too if one is waiting. You can keep signing in with your wallet, or start with a code sent to your email.
+
+**If the email already has an account.** After the code, SVM shows that account and what joining your wallet account into it would do, before anything changes:
+
+* **Moves to that account:** your points and their history, your wallets, and your missions, notifications and referrals.
+* **Stays behind:** your coins and anything they bought, such as open index positions, because coins never move between accounts. The wallet account's place on the leaderboards closes too, and you can't sign in to it again.
+
+To go ahead, select **Join the accounts**. Joining can't be undone. You're then signed in to the account with your email, and you can sign in to it with your wallet or with an email code.
 
 ## Your first visit
 

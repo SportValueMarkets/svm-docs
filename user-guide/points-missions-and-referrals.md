@@ -44,7 +44,7 @@ You'll get a notification, in the app and by email, when you complete a mission.
 
 Where Real money is available, the **Packs** tab sells **reward packs**: sealed packs of player tokens. You buy a pack with points, with USDC, or with both, depending on the pack. When you open it, you see the players you drew, and their tokens are sent to your Trading wallet, usually within a minute.
 
-To buy a pack, you need a Trading wallet and an email on your account. Any USDC is paid from your Trading wallet in the same window. If a pack isn't paid within an hour, it's cancelled and your points are returned.
+To buy a pack, you need a Trading wallet and an email on your account ([add one](create-an-account.md#wallet-only-accounts) if your account was created with a wallet). Any USDC is paid from your Trading wallet in the same window. If a pack isn't paid within an hour, it's cancelled and your points are returned.
 
 Packs change, so check the app for the latest list. When we wrote this page, the store had:
 

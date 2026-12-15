@@ -40,7 +40,7 @@ Signing wallets approve your transactions. They control the three wallets above 
 * **External wallet:** your own wallet, such as MetaMask or Rabby.
 * **Legacy SVM Pro wallet:** if you used SVM Pro, it controls your Trading wallet until you update it once.
 
-To set up your wallets, choose **Create my wallets** and follow the steps. Magic will email you an unlock code, and the same key can sign for all three wallets. You need an email on your account. You can also connect your own wallet to sign for a wallet that isn't set up yet. Never share your codes, private keys or recovery phrase.
+To set up your wallets, choose **Create my wallets** and follow the steps. Magic will email you an unlock code, and the same key can sign for all three wallets. You need an email on your account. If your account was created with a wallet, [add one first](create-an-account.md#wallet-only-accounts). You can also connect your own wallet to sign for a wallet that isn't set up yet. Never share your codes, private keys or recovery phrase.
 
 On a phone, select **ⓘ** beside a wallet to see what it's for.
 
