@@ -8,13 +8,15 @@ The SVM app works in any browser, on a computer or a phone. You can also [instal
 
 ## The header
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-header.jpg" alt="The SVM header with Predictions and Indexes, search, the Free to play mode, How it works, Sign in and Sign up, above the row of sports and the live prices strip"><figcaption><p>The header before you sign in</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-header.jpg" alt="The SVM header with Predictions and Indexes, search, the Free to play mode, coins, points, Deposit, rewards, notifications and the account menu, above the row of sports and the live prices strip"><figcaption><p>The header when you're signed in</p></figcaption></figure></div>
 
 * **SVM** takes you home.
 * **Predictions** and **Indexes** take you to the markets. In Real money mode, **Tokens** is there too.
 * **Search** finds players and games.
 * The **mode** shows whether you're trading in **Free to play** or **Real money**. See [Modes and Wallets](modes-and-wallets.md).
-* When you're signed in, you can see your **Coins** and **Points**, a gift icon for [Rewards](points-missions-and-referrals.md), the bell for your [notifications](your-profile-and-notifications.md#notifications) and your account menu. The account menu opens your profile, Portfolio, Compete, Rewards, the Terms of use, the theme and the mode, and lets you sign out.
+* Before you sign in, **How it works**, **Sign in** and **Sign up** are on the right.
+* When you're signed in, you can see your **Coins** (your **Cash** in Real money) and **Points**, **Deposit**, a gift icon for [Rewards](points-missions-and-referrals.md), the bell for your [notifications](your-profile-and-notifications.md#notifications) and your account menu. The account menu opens your profile, Portfolio, Compete, [Contests](enter-a-contest.md) while they're on, Rewards, the Terms of use, the theme and the mode, and lets you sign out.
+* **Deposit** adds money to your wallets in Real money. In Free to play it shows while contests are on, and adds dollars to your Contest wallet for their entry fees. Coins are never deposited.
 
 On the lists of games and indexes, a row of sports under the header lets you choose a sport. Then choose a league from the menu beside the list.
 

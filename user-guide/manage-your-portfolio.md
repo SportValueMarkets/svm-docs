@@ -8,15 +8,16 @@ Your portfolio shows what you hold, how it's doing and every change to your mone
 
 ## Your portfolio's value
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio.jpg" alt="Free-to-play portfolio with its value, chart, coins to trade, money in positions, total profit or loss and points"><figcaption><p>Your portfolio</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-portfolio.jpg" alt="Free-to-play portfolio with the All, Indexes, Predictions and Contests pills, its value, chart, coins to trade, coins in positions, total profit or loss, points and the Contest wallet"><figcaption><p>Your portfolio</p></figcaption></figure></div>
 
-* Choose **All**, **Indexes** or **Predictions** to see your whole portfolio or one market.
+* Choose **All**, **Indexes** or **Predictions** to see your whole portfolio or one market. While contests are on, **Contests** shows your Contest wallet, in dollars, and your contest entries. See [Enter a Contest](enter-a-contest.md).
 * **Portfolio value** is what your coins and positions are worth now. Under it, you can see your profit or loss over the range you've chosen. Select the eye to hide every amount on the page.
 * The chart shows your **Value** or your profit or loss (**P&L**) over **1D**, **1W**, **1M**, **1Y** or **All**. Move along it to read any day. A snapshot is saved once a day, so a new account's chart starts empty.
 * **Coins to trade** is the amount you can use for new trades.
 * **In positions** is what you've put into your open index and game positions, at cost.
 * **Total P&L** is your profit or loss so far, split into **Realised**, from positions you've closed, and **Unrealised**, from positions that are still open.
 * **Points** shows your points balance and links to [Rewards](points-missions-and-referrals.md).
+* **Contest wallet** shows the dollars in your Contest wallet while contests are on, or **Set up** if you haven't made one yet.
 
 Open game positions count at cost in your portfolio's value and profit, so buying one doesn't lower either.
 
@@ -38,9 +39,9 @@ On a phone, tap a position to open it, then choose **Close** or **Sell**.
 
 ## History
 
-**History** lists each change to your coins and your balance after it. You can search by player, team or game, filter by type, sport and date, change the order, and select **Export** to download it.
+**History** lists each change to your coins and your balance after it. While contests are on, switch from **Coins** to **Contest wallet** to see your entry fees, refunds and prizes in dollars. You can search by player, team or game, filter by type, sport and date, change the order, and select **Export** to download it.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with index payouts, margin and fees, game buys and sales, and deposits"><figcaption><p>Your coin history</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with an index payout, a game sale and buy, index positions and fees, and a game payout"><figcaption><p>Your coin history</p></figcaption></figure></div>
 
 | History shows | What it means |
 | --- | --- |

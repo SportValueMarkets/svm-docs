@@ -85,7 +85,7 @@ Adding margin lowers the risk of liquidation but puts more coins at risk. The ex
 
 1. Under **Your positions**, select **Add margin**.
 2. In **Margin to add**, enter at least **1 coin**.
-3. Check the new margin and liquidation level, then select **Add**.
+3. Check the new margin and liquidation level, then select **Add**, or **Keep as is** to cancel.
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-index-add-margin.jpg" alt="Adding 25 coins to a long position, with its new margin and liquidation level"><figcaption><p>Adding 25 coins to a long position</p></figcaption></figure></div>
 

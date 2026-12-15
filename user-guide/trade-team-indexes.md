@@ -28,7 +28,7 @@ While a league match is being played, the index moves with each live update, and
 
 Trading works in the same way as it does for players. Choose **Long** or **Short**, your leverage and your amount, then check the ticket before you open a position.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-team-position.jpg" alt="An open short position on a team, with Close and Add margin buttons, next to a message confirming the trade"><figcaption><p>An open short on a team</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-team-position.jpg" alt="An open short position on a team, with Close and Add margin buttons, beside the trading ticket"><figcaption><p>An open short on a team</p></figcaption></figure></div>
 
 After you open a position, the ticket confirms its entry price, exposure and margin. The position appears under **Your positions**, where you can close it or add margin. Its profit or loss already includes the opening fee and the estimated closing fee, so it can start slightly negative.
 

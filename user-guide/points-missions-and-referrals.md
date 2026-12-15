@@ -8,7 +8,7 @@ Points reward what you do on SVM. They're separate from coins, you can't trade w
 
 <div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-rewards.jpg" alt="Rewards page with a points balance and ways to earn points"><figcaption><p>Your points and ways to earn more</p></figcaption></figure></div>
 
-Your points balance also shows where you are on this week's leaderboard.
+Your points balance also shows where you are on this week's leaderboard. Below it are four tabs: **Earn**, **Packs** (where Real money is available), **Referrals** and **History**.
 
 ## Earn points
 
@@ -39,6 +39,25 @@ Missions may change, so check the app for the latest list. When we wrote this pa
 | **Win the leaderboard** | Finish first on the weekly leaderboard | 200 |
 
 You'll get a notification, in the app and by email, when you complete a mission.
+
+## Packs
+
+Where Real money is available, the **Packs** tab sells **reward packs**: sealed packs of player tokens. You buy a pack with points, with USDC, or with both, depending on the pack. When you open it, you see the players you drew, and their tokens are sent to your Trading wallet, usually within a minute.
+
+To buy a pack, you need a Trading wallet and an email on your account. Any USDC is paid from your Trading wallet in the same window. If a pack isn't paid within an hour, it's cancelled and your points are returned.
+
+Packs change, so check the app for the latest list. When we wrote this page, the store had:
+
+| Pack | What's inside | Price |
+| --- | --- | --- |
+| **Bronze** | 5 players whose token market hasn't opened yet, 1,000 tokens each | 1,000 points, or $10 |
+| **Large Bronze** | 5 such players, 10,000 tokens each | 10,000 points, or $100 |
+| **Silver** | 5 players from the whole market, listed ones included, 5,000 tokens each | 1,000 points + $10, or $20 |
+| **Mystery** | A chance of a cash prize or a free Bronze Pack | 1,000 points |
+
+A Mystery Pack wins $1 (0.6% chance), $10 (0.3%), $100 (0.1%) or a free Bronze Pack (20%). The other 79% win nothing. Cash prizes are sent to your Trading wallet. They come from a weekly fund, and a prize the fund can't pay that week counts as nothing: the store says which prizes are out.
+
+Packs cost real money and points, and the tokens inside can lose value. See [Trade Player Tokens](trade-player-tokens.md).
 
 ## Referrals and history
 

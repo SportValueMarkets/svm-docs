@@ -17,11 +17,15 @@ To appear on the weekly leaderboard, you need to have traded in the past 7 days 
 
 Beside each trader, you can see how much they traded (**Volume**), their number of **Trades**, their **Win rate**, their points and their profit or return.
 
+The leaderboards are worked out once a day from each account's value, so a trade you make today shows tomorrow. An open game prediction counts at what it cost until it's sold or settled.
+
+While contests are on, the leaderboard also links to **Contests**, where you pay an entry fee to compete for prizes. See [Enter a Contest](enter-a-contest.md).
+
 ## Your rank
 
 When you're signed in, your own card shows your rank, your profit all time and this week, your return this week, your portfolio value, volume, trades, win rate, points and the weekly points you'd get if they were paid now.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-leaderboard-card.png" alt="A trader's leaderboard card with their rank, profit, return, portfolio value, volume, trades, win rate, points and weekly points"><figcaption><p>Your leaderboard card</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-leaderboard-card.png" alt="Your leaderboard card with your rank, profit, return, portfolio value, volume, trades, win rate, points and weekly points"><figcaption><p>Your leaderboard card</p></figcaption></figure></div>
 
 ## Weekly points
 

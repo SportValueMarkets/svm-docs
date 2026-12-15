@@ -26,7 +26,7 @@ Each page shows one mode's money: coins in Free to play, dollars in Real money. 
 
 You don't need a wallet for free-to-play trading. To see your wallets, open your account menu, select your name to view your profile, then open **Account & security**.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-wallets.png" alt="The signing wallets and the Prediction, Contest and Trading wallets in Account & security"><figcaption><p>Your wallets in Account & security</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-wallets.png" alt="The Prediction, Contest and Trading wallets in Account & security, before they are set up"><figcaption><p>Your wallets in Account & security</p></figcaption></figure></div>
 
 Your money sits in three wallets, one for each purpose:
 

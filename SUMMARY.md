@@ -51,6 +51,7 @@
 * [Trade Player Tokens](user-guide/trade-player-tokens.md)
 * [Manage Your Portfolio](user-guide/manage-your-portfolio.md)
 * [Leaderboards](user-guide/leaderboards.md)
+* [Enter a Contest](user-guide/enter-a-contest.md)
 * [Points, Missions and Referrals](user-guide/points-missions-and-referrals.md)
 * [Your Profile and Notifications](user-guide/your-profile-and-notifications.md)
 * [Player, Team and Match Stats](user-guide/player-team-and-match-stats.md)

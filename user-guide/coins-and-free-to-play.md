@@ -31,4 +31,4 @@ See [Points, Missions and Referrals](points-missions-and-referrals.md).
 
 ## Cash in Free to play
 
-Coins are the only money you trade with in Free to play. The only cash you can hold in Free to play is in your **Contest wallet**, for paid contests when they're open. It's shown beside your coins but never added to them. See [Modes and Wallets](modes-and-wallets.md#wallets).
+Coins are the only money you trade with in Free to play. The only cash you can hold in Free to play is in your **Contest wallet**, for [paid contests](enter-a-contest.md) when they're open. It's shown beside your coins but never added to them. See [Modes and Wallets](modes-and-wallets.md#wallets).
