@@ -24,7 +24,7 @@ A contest's page shows the prize pool, the number of entrants, what each place p
 ## Enter
 
 1. Open the contest and read its rules and dates.
-2. If you don't have a **Contest wallet** yet, select **Create my Contest wallet**, or connect your own wallet. You need an email on your account.
+2. If you don't have a **Contest wallet** yet, select **Create my Contest wallet**, or connect your own wallet. You need an email on your account. If you don't have one, select **Add your email**, and your entry carries on once it's added.
 3. Add USDC to your Contest wallet with **Deposit**. See [Modes and Wallets](modes-and-wallets.md#deposit-and-withdraw).
 4. Choose your fee and confirm. The app shows about what first place would pay for that fee.
 

@@ -41,7 +41,7 @@ On a phone, tap a position to open it, then choose **Close** or **Sell**.
 
 **History** lists each change to your coins and your balance after it. While contests are on, switch from **Coins** to **Contest wallet** to see your entry fees, refunds and prizes in dollars. You can search by player, team or game, filter by type, sport and date, change the order, and select **Export** to download it.
 
-<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with an index payout, a game sale and buy, index positions and fees, and a game payout"><figcaption><p>Your coin history</p></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/guide-history.jpg" alt="Coin history with an index payout, fee and position, a prediction sale and buy, and the starting deposit"><figcaption><p>Your coin history</p></figcaption></figure></div>
 
 | History shows | What it means |
 | --- | --- |
@@ -49,9 +49,9 @@ On a phone, tap a position to open it, then choose **Close** or **Sell**.
 | **Index position** | Margin for a new position, or margin you added |
 | **Index fee** | The fee for opening a position |
 | **Index payout** | Coins returned from a position, after any closing fee |
-| **Game buy** | Coins used to buy a game position |
-| **Game sale** | Coins from selling a game position |
-| **Game payout** | Coins from a winning game position, or a refund |
+| **Prediction buy** | Coins used to buy a prediction on a game |
+| **Prediction sale** | Coins from selling a prediction |
+| **Prediction payout** | Coins from a winning prediction, or a refund |
 | **Adjustment** | A correction made by SVM |
 
 ## Real money
