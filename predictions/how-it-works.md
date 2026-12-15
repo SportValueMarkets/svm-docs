@@ -22,15 +22,15 @@ This example shows free-to-play trading with no fees. Real-money trades may incl
 
 ### Trading with coins
 
-Coin trades use Polymarket's live order book to set the price, but they are never sent to Polymarket. An order fills in full at a price within your limit, or not at all. You can sell before a market closes, as long as it is accepting orders and there is enough liquidity.
+Coin trades use Polymarket's live order book to set the price, but they are never sent to Polymarket. SVM reads the order book twice, two seconds apart, and uses the worse price. An order fills in full at no more than 2¢ above the average price you were quoted, or not at all. Orders stop once a result has been proposed, or if the game is over, cancelled, postponed or suspended. You can sell before a market closes, as long as it is accepting orders and there is enough liquidity.
 
 ### Trading with real money
 
-Where real-money trading is available, orders are placed on Polymarket, on the Polygon network, from a wallet you control. Polymarket matches and settles them. Its terms and location rules apply.
+Where real-money trading is available, orders are placed on Polymarket, on the Polygon network, from your Prediction wallet, which you control. Each order fills at once or not at all, and never costs more than the amount you enter or the max price shown. Polymarket matches and settles them. Its terms and location rules apply.
 
 ### Results
 
-Positions are settled using **Polymarket's resolution**, not SVM's opinion or a live score.
+Positions are settled using **Polymarket's resolution**, not SVM's opinion or a live score. SVM checks for results every few minutes and notifies you when a position settles.
 
 * A winning share pays 1.
 * A losing share pays 0.

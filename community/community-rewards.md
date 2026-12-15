@@ -44,6 +44,6 @@ Depending on the program, you may be rewarded for:
 
 ## Using Your Points
 
-In real money mode, you can spend points on **reward packs**: sealed packs of player tokens, sent to your Trading wallet when you open them. Points will also count toward a future $SVM airdrop.
+In real money mode, you can spend points on [reward packs](../user-guide/points-missions-and-referrals.md#packs): sealed packs of player tokens, sent to your Trading wallet when you open them. The Mystery Pack is a chance at a cash prize. Points will also count toward a future $SVM airdrop.
 
 Points don't guarantee a token, airdrop or prize. We publish the rules, including who can take part, before each one opens.

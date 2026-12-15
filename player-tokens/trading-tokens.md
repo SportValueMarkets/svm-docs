@@ -20,13 +20,13 @@ When trading first opens, a new player token trades on a bonding curve. The [Tok
 
 ### 2. The AMM: The "Open Ocean" (Post-Graduation)
 
-Once enough people have bought the token, SVM closes the bonding curve, and the token "graduates." At this point, it moves to an AMM (Uniswap first, and then any other exchange).
+When SVM decides a token is ready, it closes the bonding curve and the token "graduates." Closing a curve is permanent. Its remaining reserves go to SVM's treasury, which opens a Uniswap V3 pool for the token against USDC and provides the pool's liquidity. From then on, the SVM app trades the token in that pool, and the **Trade token** panel shows the venue as **Uniswap V3**.
 
 ### Why move to an AMM?
 
-* Decentralized Trading: Once on an AMM, the token can be listed on other DEXes (Decentralized Exchanges) or even centralized exchanges willing to list it.
-* Permanent Liquidity: SVM takes the USDC raised during the bonding curve phase, pairs it with the remaining tokens, and deposits it into the AMM.
-* Standardization: Most of the DeFi world (bots, charts, wallets) is built to read AMM pools. Moving to an AMM makes the token "official" and easier to use with crypto tools.
+* Open market: the pool's price comes from trading, not from a formula, and anyone can trade in it.
+* Liquidity from the treasury: the treasury's position in the pool keeps the token tradable after the curve closes.
+* Standardization: player tokens are standard ERC-20 tokens on Base, and most of the DeFi world (bots, charts, wallets) is built to read Uniswap pools, so the token works with common crypto tools.
 
 ### Before you trade
 

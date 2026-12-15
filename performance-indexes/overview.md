@@ -6,7 +6,7 @@ icon: chart-line
 
 ### 📈 Trade form, long or short
 
-A Performance Index turns a player's or team's form into one number. It follows how they play from match to match.
+A Performance Index turns a player's or team's form into one number. It follows how they play from match to match, and moves live while a football match is being played.
 
 * If you expect their form to improve, go **long**.
 * If you expect it to fall, go **short**.
@@ -15,8 +15,8 @@ Unlike a prediction, an index doesn't end after one game. It keeps following the
 
 ### Two numbers to know
 
-* **The index** measures form. Only counted matches move it, so buying and selling can't change it.
-* **The market price** is the price people trade around. Buying and selling can move it above or below the index. When a match moves the index, the market price moves by the same percentage.
+* **The index** measures form. Only matches move it, so buying and selling can't change it.
+* **The market price** is the price people trade around. Buying and selling can move it above or below the index. When a match, or a live update during it, moves the index, the market price moves by the same percentage.
 
 The price you get also depends on the size of your trade.
 

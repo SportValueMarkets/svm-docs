@@ -105,7 +105,7 @@ An account plays in two modes:
 * **Free to play,** with coins that cost nothing - no wallet, no deposit, no risk. Free to play covers Predictions and Performance Indexes, long or short.
 * **Real money,** with a wallet you connect or have made for you, where the law allows it. Sport Tokens are traded for real money only.
 
-Everything else is shared across both modes: one sign-in, one profile, one portfolio, one points balance, and the same missions, leaderboards, referrals and notifications.
+One sign-in, one profile, one points balance, and the same missions, referrals and notifications cover both modes. Each mode shows only its own money: it has its own portfolio and its own leaderboards.
 
 Coins can't be turned into money, and money can't buy coins. Always check the mode before you trade.
 
