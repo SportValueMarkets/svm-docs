@@ -29,9 +29,9 @@ When you're signed in, your own card shows your rank, your profit all time and t
 
 ## Weekly points
 
-Points are paid every Monday for the previous week. First place gets **1,000 points**, and each lower place gets fewer, down to 1 point. Lower places don't get any. The winner of a weekly leaderboard also completes the **Win the leaderboard** mission. Weekly points are held for 3 days before you can spend them.
+Points are paid every Monday for the previous week. First place gets **100 points**, and each lower place gets fewer, down to 1 point for 31st. Lower places don't get any. The winner of a weekly leaderboard also completes the **Win the leaderboard** mission. Weekly points are held for 3 days before you can spend them.
 
-The real-money weekly leaderboard pays points in the same way. To be paid, you need an email on your account, at least 3 trades and at least $50 at work in the past 7 days.
+The real-money weekly leaderboard pays from **1,000 points** for first place down to 1 point for 47th. To be paid, you need an email on your account, at least 3 trades and at least $50 at work in the past 7 days.
 
 ## Your public profile
 

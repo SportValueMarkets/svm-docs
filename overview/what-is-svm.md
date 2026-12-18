@@ -117,7 +117,7 @@ SVM rewards taking part, not only winning trades:
 
 * **Points** for trading, missions, invites and the weekly leaderboard, starting with 50 when you sign up. Points are rewards: you can't trade or withdraw them.
 * **Missions** lead you to your first trades and reward each step.
-* **Leaderboards** rank traders all time and week by week. The weekly board ranks by percentage return, so a small portfolio can beat a large one, and its winner gets 1,000 points.
+* **Leaderboards** rank traders all time and week by week. The weekly board ranks by percentage return, so a small portfolio can beat a large one, and its winner gets 100 points, or 1,000 on the Real money board.
 * **Referrals** give you and a friend 1,000 points each when the referral qualifies.
 * **Your public profile** shows your rank and record, or you can turn it off and be ranked as a private trader.
 * **Community campaigns** on Zealy and TaskOn reward quests in and around the app.
