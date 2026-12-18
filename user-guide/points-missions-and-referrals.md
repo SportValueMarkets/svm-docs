@@ -13,13 +13,13 @@ Your points balance also shows where you are on this week's leaderboard. Below i
 ## Earn points
 
 * **Welcome bonus:** get **50 points** when you first verify your email or sign up with Google.
-* **Trade every day:** get **10 points** for the first index position you open each day, whatever its size.
+* **Trade every day:** get **1 point** for the first index position you open with coins each day, whatever its size.
 * **Trade games with coins:** earn points when you buy or sell. The rate can change.
 * **Invite friends:** you and your friend each get **1,000 points** if the referral qualifies.
-* **Weekly leaderboard:** earn up to **1,000 points**. See [Leaderboards](leaderboards.md#weekly-points).
+* **Weekly leaderboard:** earn up to **100 points**, or up to **1,000** on the Real money leaderboard. See [Leaderboards](leaderboards.md#weekly-points).
 * **Missions:** earn points for each mission you complete.
 
-In Real money, trading player tokens and indexes, and holding top players' tokens, also earn points.
+In Real money, your first player-token trade each day earns **10 points**, and trading player tokens and indexes, and holding top players' tokens, also earn points.
 
 Other activities may also earn points. Check the app for current offers.
 
