@@ -33,7 +33,7 @@ In your profile, under **Notifications**, you can turn each kind of notification
 * **Player-token price alerts:** in Real money, when a token you hold moves at least 30% in a day
 * **Weekly Summary** and **Product news**, by email
 
-Everything is on for a new account. Notifications about your own money, such as a filled order or a deposit, always show in the app and are never emailed.
+Everything is on for a new account. Notifications about your own money, such as a filled order or a deposit, have no switch: they always show in the app, and only deposits and withdrawals are emailed too. You hear about deposits and withdrawals for your Prediction and Trading wallets, not your Contest wallet, and a Trading wallet deposit is emailed only from 1 USDC, at most five an hour.
 
 You can also choose whether to get offers by email (**Marketing**), and subscribe to the **Newsletter**.
 
